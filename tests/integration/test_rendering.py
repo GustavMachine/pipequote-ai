@@ -115,7 +115,9 @@ def test_customer_text_sits_next_to_ours(quote: PricedQuote) -> None:
     line = quote.lines[0].model_copy(update={"customer_description": "Texto del cliente"})
     priced = quote.model_copy(update={"lines": [line, *quote.lines[1:]]})
     sheet = load_workbook(BytesIO(render_xlsx(priced, None))).worksheets[0]
-    header = next(row for row in sheet.iter_rows(values_only=True) if "Lo que pidió el cliente" in row)
+    header = next(
+        row for row in sheet.iter_rows(values_only=True) if "Lo que pidió el cliente" in row
+    )
     row = next(r for r in sheet.iter_rows(values_only=True) if r[0] == line.line_no)
     assert row[header.index("Lo que pidió el cliente")] == "Texto del cliente"
     assert row[header.index("Lo que ofrecemos")].startswith(line.description)

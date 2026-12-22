@@ -7,7 +7,14 @@ from pipequote.contracts.enums import Uom
 from pipequote.domain.display import UOM_LABELS, show_percent
 
 COLUMNS = (
-    "Ítem", "Lo que pidió el cliente", "Lo que ofrecemos", "Cantidad", "Und.", "P. unitario", "Dcto.", "Importe",
+    "Ítem",
+    "Lo que pidió el cliente",
+    "Lo que ofrecemos",
+    "Cantidad",
+    "Und.",
+    "P. unitario",
+    "Dcto.",
+    "Importe",
 )
 NOT_QUOTED = "No cotizado"
 SYNTHETIC_NOTICE = "Documento de demostración. Cliente, productos, precios y marcas son ficticios."
