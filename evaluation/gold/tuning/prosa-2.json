@@ -1,0 +1,67 @@
+{
+ "group": "prosa",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Hola, necesitamos para una parada de planta 24 de te recta 2\" SCH. 80 A234 WPB BW ASME B16.9; también 50 de reducción concéntrica 6\" x 4\" STD A234 Gr. WPB BW B16.9, y por último 24 de válvula check tipo columpio 3\" clase 300 flanged RF A216 WCB trim 8 B16.34. Entrega en 15 días."
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  }
+ ],
+ "items": [
+  {
+   "category": "TEE",
+   "quantity": "24",
+   "uom": null,
+   "attributes": {
+    "type": "recta",
+    "nps": "2\"",
+    "schedule": "SCH. 80",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "50",
+   "uom": null,
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "6\"",
+    "nps_2": "4\"",
+    "schedule": "STD",
+    "material": "A234 Gr. WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "24",
+   "uom": null,
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "3\"",
+    "class": "clase 300",
+    "ends": "flanged",
+    "face": "RF",
+    "material": "A216 WCB",
+    "trim": "trim 8",
+    "design_std": "B16.34"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "kind": "DELIVERY",
+   "items": [
+    1,
+    2,
+    3
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "por-cliente",
+  "position": {
+    "x": 646,
+    "y": 448,
+    "z": 12000,
+    "height": 256,
+    "width": 614,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cliente"
+                    }
+                  },
+                  "Property": "Cliente"
+                }
+              },
+              "queryRef": "Cliente.Cliente",
+              "nativeQueryRef": "Cliente"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Solicitudes"
+                    }
+                  },
+                  "Property": "Solicitudes recibidas"
+                }
+              },
+              "queryRef": "Solicitudes.Solicitudes recibidas",
+              "nativeQueryRef": "Solicitudes recibidas",
+              "displayName": "Recibidas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Solicitudes"
+                    }
+                  },
+                  "Property": "Solicitudes cotizadas"
+                }
+              },
+              "queryRef": "Solicitudes.Solicitudes cotizadas",
+              "nativeQueryRef": "Solicitudes cotizadas",
+              "displayName": "Cotizadas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Solicitudes"
+                    }
+                  },
+                  "Property": "Solicitudes abiertas"
+                }
+              },
+              "queryRef": "Solicitudes.Solicitudes abiertas",
+              "nativeQueryRef": "Solicitudes abiertas",
+              "displayName": "Abiertas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Solicitudes"
+                    }
+                  },
+                  "Property": "Horas hasta aprobar"
+                }
+              },
+              "queryRef": "Solicitudes.Horas hasta aprobar",
+              "nativeQueryRef": "Horas hasta aprobar",
+              "displayName": "Horas hasta aprobar"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Solicitudes"
+                  }
+                },
+                "Property": "Solicitudes recibidas"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Por cliente'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Por cliente'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

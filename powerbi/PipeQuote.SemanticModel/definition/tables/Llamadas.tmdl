@@ -1,0 +1,92 @@
+/// Una fila por llamada real a la API. Las respuestas grabadas no cuentan.
+table Llamadas
+
+	/// Llamadas a la API. No incluye respuestas grabadas.
+	measure 'Llamadas reales' = COUNTROWS(Llamadas) + 0
+		formatString: #,0
+
+	/// En dólares, según los tokens que informó la API.
+	measure 'Costo de IA' = DIVIDE(SUM(Llamadas[CostoMillonésimas]), 1000000) + IF(NOT ISINSCOPE(Fecha[Fecha]), 0)
+		formatString: #,0.0000
+
+	/// Mediana del tiempo de respuesta.
+	measure 'Segundos por llamada' = DIVIDE(MEDIAN(Llamadas[LatenciaMs]), 1000)
+		formatString: #,0.0
+
+	/// Llamadas en las que algún dato no se encontró en el documento y se descartó.
+	measure '% con datos rechazados' = DIVIDE(CALCULATE(COUNTROWS(Llamadas), Llamadas[Resultado] = "Con datos rechazados"), COUNTROWS(Llamadas))
+		formatString: 0.0 %;-0.0 %;0.0 %
+
+	/// Explica por qué la página está vacía.
+	measure 'Aviso de IA' = IF(COUNTROWS(ALL(Llamadas)) > 0, "", "Sin llamadas reales todavía: estas cifras se llenarán al usar la API.")
+
+	column IdLlamada
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: llm_call_id
+
+	column IdSolicitud
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: request_id
+
+	column IdCliente
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column 'Día'
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: called_date
+
+	column Modelo
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model
+
+	column Resultado
+		dataType: string
+		summarizeBy: none
+		sourceColumn: outcome
+
+	column TokensEntrada
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: input_tokens
+
+	column TokensSalida
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: output_tokens
+
+	column 'CostoMillonésimas'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: cost_usd_e6
+
+	column LatenciaMs
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: latency_ms
+
+	partition Llamadas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "fact_llm_call.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"llm_call_id", Int64.Type}, {"request_id", Int64.Type}, {"customer_id", Int64.Type}, {"called_date", type date}, {"model", type text}, {"outcome", type text}, {"input_tokens", Int64.Type}, {"output_tokens", Int64.Type}, {"cost_usd_e6", Int64.Type}, {"latency_ms", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

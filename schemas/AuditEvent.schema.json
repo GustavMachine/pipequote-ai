@@ -1,0 +1,107 @@
+{
+  "$defs": {
+    "ActorType": {
+      "enum": [
+        "USER",
+        "SYSTEM",
+        "MODEL"
+      ],
+      "title": "ActorType",
+      "type": "string"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "JsonValue": {},
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "Timestamp": {
+      "format": "date-time",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "action": {
+      "$ref": "#/$defs/Text"
+    },
+    "actor_type": {
+      "$ref": "#/$defs/ActorType"
+    },
+    "after": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "After"
+    },
+    "before": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "$ref": "#/$defs/JsonValue"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Before"
+    },
+    "contract": {
+      "const": "AuditEvent",
+      "default": "AuditEvent",
+      "title": "Contract",
+      "type": "string"
+    },
+    "entity": {
+      "$ref": "#/$defs/Text"
+    },
+    "entity_id": {
+      "$ref": "#/$defs/Text"
+    },
+    "occurred_at": {
+      "$ref": "#/$defs/Timestamp"
+    },
+    "user_id": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Id"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "occurred_at",
+    "actor_type",
+    "user_id",
+    "entity",
+    "entity_id",
+    "action",
+    "before",
+    "after"
+  ],
+  "title": "AuditEvent",
+  "type": "object"
+}

@@ -1,0 +1,43 @@
+/// Totales calculados por SQL sobre la base, para comprobar las medidas.
+table Control
+
+	/// Total según la base de datos.
+	measure 'Valor en SQL' = SUM(Control[SQL])
+		formatString: #,0.00##
+
+	/// La medida del mismo nombre, sin filtros de fecha ni de cliente.
+	measure 'Valor en Power BI' = CALCULATE(SWITCH(SELECTEDVALUE(Control[Medida]), "Solicitudes recibidas", [Solicitudes recibidas], "Solicitudes cotizadas", [Solicitudes cotizadas], "Solicitudes abiertas", [Solicitudes abiertas], "Líneas pedidas", [Líneas pedidas], "Líneas con intervención", [Líneas con intervención], "Líneas no cotizadas", [Líneas no cotizadas], "Bloqueos", [Bloqueos], "Bloqueos abiertos", [Bloqueos abiertos], "Avisos", [Avisos], "Cotizaciones aprobadas", [Cotizaciones aprobadas], "Importe aprobado", [Importe aprobado], "Base imponible aprobada", [Base imponible aprobada], "IGV aprobado", [IGV aprobado], "Importe por aprobar", [Importe por aprobar], "Descuento aprobado", [Descuento aprobado], "Llamadas reales", [Llamadas reales], "Costo de IA", [Costo de IA]), REMOVEFILTERS(Fecha), REMOVEFILTERS(Cliente))
+		formatString: #,0.00##
+
+	/// Cuántos totales coinciden hasta el centésimo.
+	measure 'Totales iguales' = SUMX(Control, IF(ABS([Valor en SQL] - [Valor en Power BI]) < 0.005, 1, 0))
+		formatString: #,0
+
+	/// Cuántos totales se comparan.
+	measure 'Totales comprobados' = COUNTROWS(Control)
+		formatString: #,0
+
+	/// Dice si la fila o el conjunto coincide.
+	measure Coincide = IF([Totales comprobados] > 0, IF([Totales iguales] = [Totales comprobados], "✔ Sí", "✖ No"), "Sin datos")
+
+	column Medida
+		dataType: string
+		summarizeBy: none
+		sourceColumn: measure
+
+	column SQL
+		dataType: double
+		summarizeBy: none
+		sourceColumn: value
+
+	partition Control = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "control.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"measure", type text}, {"value", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

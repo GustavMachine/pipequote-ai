@@ -1,0 +1,125 @@
+{
+  "$defs": {
+    "BasisPoints": {
+      "description": "1 % = 100",
+      "maximum": 10000,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "DecisionType": {
+      "enum": [
+        "SELECT_PRODUCT",
+        "ACCEPT_SUBSTITUTE",
+        "REJECT_CANDIDATE",
+        "SET_PRICE",
+        "SET_DISCOUNT",
+        "EXCLUDE"
+      ],
+      "title": "DecisionType",
+      "type": "string"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "Timestamp": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "UnitPriceE4": {
+      "description": "Precio sin IGV, en diezmilésimos",
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Decisión de una persona. No existe un campo para atribuirla al sistema o al modelo.",
+  "properties": {
+    "candidate_id": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Id"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "contract": {
+      "const": "ReviewDecision",
+      "default": "ReviewDecision",
+      "title": "Contract",
+      "type": "string"
+    },
+    "decided_at": {
+      "$ref": "#/$defs/Timestamp"
+    },
+    "decided_by": {
+      "$ref": "#/$defs/Id"
+    },
+    "decision_type": {
+      "$ref": "#/$defs/DecisionType"
+    },
+    "discount_bp": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "justification": {
+      "$ref": "#/$defs/Text"
+    },
+    "line_id": {
+      "$ref": "#/$defs/Id"
+    },
+    "request_id": {
+      "$ref": "#/$defs/Id"
+    },
+    "resolves_exceptions": {
+      "items": {
+        "$ref": "#/$defs/Id"
+      },
+      "title": "Resolves Exceptions",
+      "type": "array"
+    },
+    "unit_price_e4": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/UnitPriceE4"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "request_id",
+    "line_id",
+    "decision_type",
+    "candidate_id",
+    "unit_price_e4",
+    "discount_bp",
+    "justification",
+    "resolves_exceptions",
+    "decided_by",
+    "decided_at"
+  ],
+  "title": "ReviewDecision",
+  "type": "object"
+}

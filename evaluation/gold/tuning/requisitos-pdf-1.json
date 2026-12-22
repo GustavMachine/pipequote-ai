@@ -1,0 +1,147 @@
+{
+ "group": "requisitos-pdf",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Para las bridas se requiere certificado 3.1. Solicitamos un descuento de 10 % por volumen."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-P1-B01",
+   "text": "Item | Descripción | Cantidad | Unidad"
+  },
+  {
+   "id": "D2-P1-B02",
+   "text": "Item: 1 | Descripción: Tubería 4 pulg XS A53 Gr.B SMLS BE B36.10M | Cantidad: 1 | Unidad: mts"
+  },
+  {
+   "id": "D2-P1-B03",
+   "text": "Item: 2 | Descripción: Brida ciega 2 1/2\" 600 LB RF A182 F316L B16.5 | Cantidad: 120 | Unidad: EA"
+  },
+  {
+   "id": "D2-P1-B04",
+   "text": "Item: 3 | Descripción: Codo 90° radio largo 4\" XS A403 WP316L BW B16.9 | Cantidad: 120 | Unidad: pza"
+  },
+  {
+   "id": "D2-P1-B05",
+   "text": "Item: 4 | Descripción: Tee recta 4 pulg STD WPB soldable a tope ASME B16.9 | Cantidad: 4 | Unidad: und"
+  },
+  {
+   "id": "D2-P1-B06",
+   "text": "Item: 5 | Descripción: Reducción excéntrica 4\" x 2\" STD A234 Gr. WPB BW B16.9 | Cantidad: 12 | Unidad: EA"
+  },
+  {
+   "id": "D2-P1-B07",
+   "text": "Item: 6 | Descripción: Válvula bola 8\" 600 LB bridada RF ASTM A216 WCB 316/PTFE API 600 | Cantidad: 6 | Unidad: EA"
+  }
+ ],
+ "items": [
+  {
+   "category": "PIPE",
+   "quantity": "1",
+   "uom": "mts",
+   "attributes": {
+    "nps": "4 pulg",
+    "schedule": "XS",
+    "material": "A53 Gr.B",
+    "manufacture": "SMLS",
+    "ends": "BE",
+    "dim_std": "B36.10M"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "120",
+   "uom": "EA",
+   "attributes": {
+    "type": "ciega",
+    "nps": "2 1/2\"",
+    "class": "600 LB",
+    "face": "RF",
+    "material": "A182 F316L",
+    "dim_std": "B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "120",
+   "uom": "pza",
+   "attributes": {
+    "type": "90° radio largo",
+    "nps": "4\"",
+    "schedule": "XS",
+    "material": "A403 WP316L",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "4",
+   "uom": "und",
+   "attributes": {
+    "type": "recta",
+    "nps": "4 pulg",
+    "schedule": "STD",
+    "material": "WPB",
+    "ends": "soldable a tope",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "12",
+   "uom": "EA",
+   "attributes": {
+    "type": "excéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "STD",
+    "material": "A234 Gr. WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "6",
+   "uom": "EA",
+   "attributes": {
+    "type": "bola",
+    "nps": "8\"",
+    "class": "600 LB",
+    "ends": "bridada",
+    "face": "RF",
+    "material": "ASTM A216 WCB",
+    "trim": "316/PTFE",
+    "design_std": "API 600"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "kind": "CERTIFICATE",
+   "items": [
+    2
+   ]
+  },
+  {
+   "kind": "DISCOUNT_REQUEST",
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ ]
+}

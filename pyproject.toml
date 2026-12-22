@@ -1,0 +1,62 @@
+[project]
+name = "pipequote"
+version = "0.1.0"
+description = "Automatización trazable de cotizaciones industriales de piping"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "defusedxml>=0.7.1",
+    "openai>=3.74.1",
+    "openpyxl>=3.1.5",
+    "pdfplumber>=0.11.11",
+    "pillow>=13.0.0",
+    "pydantic>=2.10,<3",
+    "reportlab>=5.1.3",
+    "streamlit>=1.68.0",
+    "xlsxwriter>=3.3.7",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.177.1",
+    "mypy>=1.13",
+    "pypdf>=7.4.1",
+    "pytest>=8.3",
+    "ruff>=0.8",
+    "types-openpyxl>=3.1.5.20261216",
+    "types-reportlab>=5.1.0.20261217",
+]
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pipequote"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+xfail_strict = true
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "PT", "RUF", "SIM", "DTZ"]
+# RUF001-003 marcan como sospechosos caracteres normales en textos en español.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S608"]
+
+[tool.mypy]
+strict = true
+packages = ["pipequote"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = "xlsxwriter"  # no publica sus tipos
+ignore_missing_imports = true

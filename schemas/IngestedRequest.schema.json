@@ -1,0 +1,183 @@
+{
+  "$defs": {
+    "Channel": {
+      "enum": [
+        "EML",
+        "MANUAL"
+      ],
+      "title": "Channel",
+      "type": "string"
+    },
+    "DocumentKind": {
+      "enum": [
+        "EMAIL_BODY",
+        "PDF",
+        "XLSX",
+        "CSV",
+        "TXT"
+      ],
+      "title": "DocumentKind",
+      "type": "string"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "IngestedDocument": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "filename": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "kind": {
+          "$ref": "#/$defs/DocumentKind"
+        },
+        "sha256": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "size_bytes": {
+          "minimum": 0,
+          "title": "Size Bytes",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "document_id",
+        "kind",
+        "filename",
+        "sha256",
+        "size_bytes"
+      ],
+      "title": "IngestedDocument",
+      "type": "object"
+    },
+    "RejectedFile": {
+      "additionalProperties": false,
+      "description": "Contenido recibido que no se lee. El código decide si alguien debe revisarlo.",
+      "properties": {
+        "code": {
+          "enum": [
+            "DOC_UNREADABLE",
+            "DOCUMENT_NOTICE"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "filename": {
+          "$ref": "#/$defs/Text"
+        },
+        "reason": {
+          "$ref": "#/$defs/Text"
+        }
+      },
+      "required": [
+        "filename",
+        "reason",
+        "code"
+      ],
+      "title": "RejectedFile",
+      "type": "object"
+    },
+    "Sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "Timestamp": {
+      "format": "date-time",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "channel": {
+      "$ref": "#/$defs/Channel"
+    },
+    "content_hash": {
+      "$ref": "#/$defs/Sha256"
+    },
+    "contract": {
+      "const": "IngestedRequest",
+      "default": "IngestedRequest",
+      "title": "Contract",
+      "type": "string"
+    },
+    "documents": {
+      "items": {
+        "$ref": "#/$defs/IngestedDocument"
+      },
+      "title": "Documents",
+      "type": "array"
+    },
+    "is_synthetic": {
+      "title": "Is Synthetic",
+      "type": "boolean"
+    },
+    "received_at": {
+      "$ref": "#/$defs/Timestamp"
+    },
+    "rejected_files": {
+      "items": {
+        "$ref": "#/$defs/RejectedFile"
+      },
+      "title": "Rejected Files",
+      "type": "array"
+    },
+    "request_id": {
+      "$ref": "#/$defs/Id"
+    },
+    "sender": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Text"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "subject": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Text"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "request_id",
+    "channel",
+    "subject",
+    "sender",
+    "received_at",
+    "content_hash",
+    "documents",
+    "rejected_files",
+    "is_synthetic"
+  ],
+  "title": "IngestedRequest",
+  "type": "object"
+}

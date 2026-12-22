@@ -1,0 +1,111 @@
+{
+ "group": "dificiles",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Ítem | Descripción | Cant. | Und."
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Ítem: 1 | Descripción: Codo 90 LR 4 pulg SCH. 80 BW B16.9"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Ítem: 2 | Descripción: Te recta 3\" SCH 80 A234 WPB soldable a tope ASME B16.9 | Cant.: 4 | Und.: pza"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Ítem: 3 | Descripción: Reducción excéntrica 4\" x 2\" SCH 40 A234 WPB BW B16.9 | Cant.: 4 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Ítem: 4 | Descripción: Válvula check tipo columpio 4\" CL150 bridada FF ASTM A216 WCB trim #8 API 6D | Cant.: 24 | Und.: pza"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Ítem: 5 | Descripción: Tubo 1 1/2\" SCH. 80 A53 Gr.B SMLS biselado B36.10M | Cant.: 12 | Und.: m"
+  }
+ ],
+ "items": [
+  {
+   "category": "ELBOW",
+   "quantity": null,
+   "uom": null,
+   "attributes": {
+    "type": "90 LR",
+    "nps": "4 pulg",
+    "schedule": "SCH. 80",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "4",
+   "uom": "pza",
+   "attributes": {
+    "type": "recta",
+    "nps": "3\"",
+    "schedule": "SCH 80",
+    "material": "A234 WPB",
+    "ends": "soldable a tope",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "4",
+   "uom": "und",
+   "attributes": {
+    "type": "excéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "SCH 40",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "24",
+   "uom": "pza",
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "4\"",
+    "class": "CL150",
+    "ends": "bridada",
+    "face": "FF",
+    "material": "ASTM A216 WCB",
+    "trim": "trim #8",
+    "design_std": "API 6D"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "12",
+   "uom": "m",
+   "attributes": {
+    "nps": "1 1/2\"",
+    "schedule": "SCH. 80",
+    "material": "A53 Gr.B",
+    "manufacture": "SMLS",
+    "ends": "biselado",
+    "dim_std": "B36.10M"
+   }
+  }
+ ],
+ "requirements": []
+}

@@ -1,0 +1,129 @@
+{
+ "group": "tabla",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Ítem | Descripción | Cant. | Und."
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Ítem: 1 | Descripción: Válvula compuerta 6\" 600 LB bridada FF A216 WCB trim 8 B16.34 | Cant.: 12 | Und.: pza"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Ítem: 2 | Descripción: Tubería 4\" cédula 40 A53 Gr.B sin costura BE B36.10M | Cant.: 50 | Und.: m"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Ítem: 3 | Descripción: Brida slip on 6\" 600 LB FF A105 ANSI B16.5 | Cant.: 4 | Und.: pza"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Ítem: 4 | Descripción: Codo 90 LR 1 1/2\" cédula 40 A234 WPB BW B16.9 | Cant.: 50 | Und.: pza"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Ítem: 5 | Descripción: Te recta 4 pulg SCH 40 WPB soldable a tope ASME B16.9 | Cant.: 24 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R07",
+   "text": "Ítem: 6 | Descripción: Reducción excéntrica 4\" x 2\" SCH. 80 A234 WPB BW B16.9 | Cant.: 6 | Und.: pza"
+  }
+ ],
+ "items": [
+  {
+   "category": "VALVE",
+   "quantity": "12",
+   "uom": "pza",
+   "attributes": {
+    "type": "compuerta",
+    "nps": "6\"",
+    "class": "600 LB",
+    "ends": "bridada",
+    "face": "FF",
+    "material": "A216 WCB",
+    "trim": "trim 8",
+    "design_std": "B16.34"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "50",
+   "uom": "m",
+   "attributes": {
+    "nps": "4\"",
+    "schedule": "cédula 40",
+    "material": "A53 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "BE",
+    "dim_std": "B36.10M"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "4",
+   "uom": "pza",
+   "attributes": {
+    "type": "slip on",
+    "nps": "6\"",
+    "class": "600 LB",
+    "face": "FF",
+    "material": "A105",
+    "dim_std": "ANSI B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "50",
+   "uom": "pza",
+   "attributes": {
+    "type": "90 LR",
+    "nps": "1 1/2\"",
+    "schedule": "cédula 40",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "24",
+   "uom": "und",
+   "attributes": {
+    "type": "recta",
+    "nps": "4 pulg",
+    "schedule": "SCH 40",
+    "material": "WPB",
+    "ends": "soldable a tope",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "6",
+   "uom": "pza",
+   "attributes": {
+    "type": "excéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "SCH. 80",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

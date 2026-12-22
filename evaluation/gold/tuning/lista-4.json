@@ -1,0 +1,76 @@
+{
+ "group": "lista",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "- 24 m Tubería 4\" XS ASTM A106 Gr. B sin costura biselado ASME B36.10\n- 24 und Brida ciega NPS 6 CL150 FF ASTM A105 ANSI B16.5\n- 4 pza Codo 90 LR 4\" SCH. 80 A234 WPB BW B16.9\n- 10 EA Te igual 4 pulg SCH 40 WPB soldable a tope ASME B16.9"
+  },
+  {
+   "id": "D1-P1-B04",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  }
+ ],
+ "items": [
+  {
+   "category": "PIPE",
+   "quantity": "24",
+   "uom": "m",
+   "attributes": {
+    "nps": "4\"",
+    "schedule": "XS",
+    "material": "ASTM A106 Gr. B",
+    "manufacture": "sin costura",
+    "ends": "biselado",
+    "dim_std": "ASME B36.10"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "24",
+   "uom": "und",
+   "attributes": {
+    "type": "ciega",
+    "nps": "NPS 6",
+    "class": "CL150",
+    "face": "FF",
+    "material": "ASTM A105",
+    "dim_std": "ANSI B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "4",
+   "uom": "pza",
+   "attributes": {
+    "type": "90 LR",
+    "nps": "4\"",
+    "schedule": "SCH. 80",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "10",
+   "uom": "EA",
+   "attributes": {
+    "type": "igual",
+    "nps": "4 pulg",
+    "schedule": "SCH 40",
+    "material": "WPB",
+    "ends": "soldable a tope",
+    "dim_std": "ASME B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

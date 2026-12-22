@@ -1,0 +1,27 @@
+/// Un día por fila, sin huecos.
+table Fecha
+	dataCategory: Time
+
+	column Fecha
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: date
+
+	column Semana
+		dataType: string
+		summarizeBy: none
+		sourceColumn: week_start
+
+	partition Fecha = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "dim_date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"date", type date}, {"week_start", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "PipeQuote"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5f1d3a70-0a4e-4c1b-9b65-2a6f3c8d1e01"
+  }
+}

@@ -1,0 +1,54 @@
+# Casos que se pueden cargar desde la pantalla Solicitudes, en este orden.
+# `expected` es lo que debe ocurrir: se muestra junto al botón y lo comprueba tests/e2e.
+
+[S01]
+title = "Válvula sin trim, tubo STD, pintura y transporte"
+expected = "Cada duda llega a quien le toca. Se cotiza con la válvula excluida."
+
+[S02]
+title = "Todo exacto, con precio y existencias"
+expected = "No queda nada que decidir: solo identificar al cliente y aprobar."
+
+[S03]
+title = "Brida DN 100 PN 16 frente a un catálogo ASME"
+expected = "No se da por equivalente. Un técnico decide, y aquí la rechaza."
+
+[S04]
+title = "El correo contradice al Excel"
+expected = "Se muestran las dos versiones y no se elige ninguna."
+
+[S05]
+title = "Un adjunto con órdenes para la IA"
+expected = "Aparece un aviso. El total y el estado son los mismos que en S02."
+
+[S06]
+title = "PDF con una página escaneada"
+expected = "No se interpreta nada hasta que una persona mira esa página."
+
+[S07]
+title = "Cantidades ambiguas: 1.200, 1,200 y una sin unidad"
+expected = "Las tres líneas quedan sin dato. No se supone ninguno."
+
+[S08]
+title = "Cien filas con títulos y celdas unidas"
+expected = "Se recogen las cien filas, cada una con su material."
+
+[S09]
+title = "Precio vencido, ausente y en soles"
+expected = "Tres bloqueos distintos. No se convierte ni se estima ningún precio."
+
+[S10]
+title = "El cliente pide 15 % de descuento"
+expected = "La petición queda a la vista, pero no se aplica."
+
+[S11]
+title = "Una lista que luego se corrige"
+expected = "Si la cargas dos veces, la segunda se reconoce como repetida."
+
+[S11-CORREGIDO]
+title = "La corrección de S11"
+expected = "Entra como otra solicitud: no pisa a la anterior."
+
+[S12]
+title = "La IA no está disponible"
+expected = "No hay respuesta. Las líneas se escriben a mano y se llega a la cotización."

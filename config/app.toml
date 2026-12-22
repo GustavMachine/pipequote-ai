@@ -1,0 +1,17 @@
+# Configuración de la aplicación. Las rutas parten de la raíz del proyecto.
+
+# RECORDED: reproduce respuestas guardadas, sin red ni clave.
+# LIVE: envía el texto de cada solicitud a OpenAI y gasta saldo, con los límites de models.toml.
+mode = "RECORDED"
+
+# Día que se toma como «hoy», para que los precios ficticios sigan vigentes en la demostración.
+# Solo se admite con RECORDED. Sin esta línea se usa la fecha real.
+demo_date = 2026-12-18
+
+[storage]
+database = "data/local/app.db"
+originals = "data/local/originales"
+
+[quote]
+currency = "USD"
+validity_days = 10

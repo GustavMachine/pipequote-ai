@@ -1,0 +1,130 @@
+{
+ "group": "columnas",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Descripción | Diámetro | Material | Cantidad | Unidad"
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Descripción: Codo 45 LR SCH. 80 BW B16.9 | Diámetro: 3\" | Material: A403 WP316L | Cantidad: 120 | Unidad: EA"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Descripción: Tee igual SCH 40 BW ASME B16.9 | Diámetro: DN 100 | Material: WPB | Cantidad: 4 | Unidad: und"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Descripción: Reducción concéntrica SCH 40 BW B16.9 | Diámetro: 8\" x 6\" | Material: A234 WPB | Cantidad: 12 | Unidad: EA"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Descripción: Válvula bola clase 300 bridada RTJ 316/PTFE B16.34 | Diámetro: 8\" | Material: A351 CF8M | Cantidad: 6 | Unidad: und"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Descripción: Tubo SCH. 80 sin costura biselado ASME B36.10 | Diámetro: 8\" | Material: A53 Gr.B | Cantidad: 2 | Unidad: mts"
+  },
+  {
+   "id": "D2-S1-R07",
+   "text": "Descripción: Brida WN CL 300 RTJ SCH 80 B16.5 | Diámetro: 3\" | Material: A182 F316L | Cantidad: 24 | Unidad: pza"
+  }
+ ],
+ "items": [
+  {
+   "category": "ELBOW",
+   "quantity": "120",
+   "uom": "EA",
+   "attributes": {
+    "type": "45 LR",
+    "nps": "3\"",
+    "schedule": "SCH. 80",
+    "material": "A403 WP316L",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "4",
+   "uom": "und",
+   "attributes": {
+    "type": "igual",
+    "nps": "DN 100",
+    "schedule": "SCH 40",
+    "material": "WPB",
+    "ends": "BW",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "12",
+   "uom": "EA",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "8\"",
+    "nps_2": "6\"",
+    "schedule": "SCH 40",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "6",
+   "uom": "und",
+   "attributes": {
+    "type": "bola",
+    "nps": "8\"",
+    "class": "clase 300",
+    "ends": "bridada",
+    "face": "RTJ",
+    "material": "A351 CF8M",
+    "trim": "316/PTFE",
+    "design_std": "B16.34"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "2",
+   "uom": "mts",
+   "attributes": {
+    "nps": "8\"",
+    "schedule": "SCH. 80",
+    "material": "A53 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "biselado",
+    "dim_std": "ASME B36.10"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "24",
+   "uom": "pza",
+   "attributes": {
+    "type": "WN",
+    "nps": "3\"",
+    "class": "CL 300",
+    "face": "RTJ",
+    "schedule": "SCH 80",
+    "material": "A182 F316L",
+    "dim_std": "B16.5"
+   }
+  }
+ ],
+ "requirements": []
+}

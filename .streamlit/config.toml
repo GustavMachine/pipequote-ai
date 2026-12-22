@@ -1,0 +1,27 @@
+[server]
+# Solo este equipo puede abrir la aplicación: los roles son simulados y no protegen nada.
+address = "localhost"
+maxUploadSize = 20
+# Sin esto, la primera vez pide un correo en la terminal y no se abre hasta responder.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# El detalle técnico de un error se queda en la consola.
+showErrorDetails = "type"
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0b5c7a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f2f5f6"
+textColor = "#16242b"
+borderColor = "#c9d3d7"
+baseRadius = "4px"
+showWidgetBorder = true
+showSidebarBorder = true
+headingFontSizes = ["1.75rem", "1.3rem", "1.1rem"]
+headingFontWeights = [650, 650, 650]

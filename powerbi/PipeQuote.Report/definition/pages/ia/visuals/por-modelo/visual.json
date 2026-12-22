@@ -1,0 +1,147 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "por-modelo",
+  "position": {
+    "x": 20,
+    "y": 464,
+    "z": 12000,
+    "height": 240,
+    "width": 1240,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Llamadas"
+                    }
+                  },
+                  "Property": "Modelo"
+                }
+              },
+              "queryRef": "Llamadas.Modelo",
+              "nativeQueryRef": "Modelo"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Llamadas"
+                    }
+                  },
+                  "Property": "Llamadas reales"
+                }
+              },
+              "queryRef": "Llamadas.Llamadas reales",
+              "nativeQueryRef": "Llamadas reales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Llamadas"
+                    }
+                  },
+                  "Property": "Costo de IA"
+                }
+              },
+              "queryRef": "Llamadas.Costo de IA",
+              "nativeQueryRef": "Costo de IA"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Llamadas"
+                    }
+                  },
+                  "Property": "Segundos por llamada"
+                }
+              },
+              "queryRef": "Llamadas.Segundos por llamada",
+              "nativeQueryRef": "Segundos por llamada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Llamadas"
+                    }
+                  },
+                  "Property": "% con datos rechazados"
+                }
+              },
+              "queryRef": "Llamadas.% con datos rechazados",
+              "nativeQueryRef": "% con datos rechazados"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Llamadas"
+                  }
+                },
+                "Property": "Costo de IA"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Por modelo'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Por modelo'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

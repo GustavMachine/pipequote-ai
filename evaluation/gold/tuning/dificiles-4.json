@@ -1,0 +1,138 @@
+{
+ "group": "dificiles",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Ítem | Descripción | Cant. | Und."
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Ítem: 1 | Descripción: Tee igual 6\" cédula 40 WPB soldable a tope ASME B16.9 | Cant.: 50 | Und.: EA"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Ítem: 2 | Descripción: Reducción concéntrica 6\" x 4\" XS A234 Gr. WPB BW B16.9 | Cant.: 120 | Und.: EA"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Ítem: 3 | Descripción: Válvula compuerta 6\" CL150 bridada RF A216 WCB trim 8 API 6D | Cant.: 24 | Und.: pza"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Ítem: 4 | Descripción: Tubería 4 pulg cédula 40 A106 Gr.B sin costura BE B36.10M | Cant.: 2 | Und.: mts"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Ítem: 5 | Descripción: Brida ciega 4 pulg CL 300 RTJ A105 B16.5 | Cant.: 10 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R07",
+   "text": "Ítem: 6 | Descripción: Empaquetadura espiral para brida, 316 con grafito | Cant.: 48 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R08",
+   "text": "Ítem: 7 | Descripción: Flete a obra | Cant.: 1 | Und.: glb"
+  }
+ ],
+ "items": [
+  {
+   "category": "TEE",
+   "quantity": "50",
+   "uom": "EA",
+   "attributes": {
+    "type": "igual",
+    "nps": "6\"",
+    "schedule": "cédula 40",
+    "material": "WPB",
+    "ends": "soldable a tope",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "120",
+   "uom": "EA",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "6\"",
+    "nps_2": "4\"",
+    "schedule": "XS",
+    "material": "A234 Gr. WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "24",
+   "uom": "pza",
+   "attributes": {
+    "type": "compuerta",
+    "nps": "6\"",
+    "class": "CL150",
+    "ends": "bridada",
+    "face": "RF",
+    "material": "A216 WCB",
+    "trim": "trim 8",
+    "design_std": "API 6D"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "2",
+   "uom": "mts",
+   "attributes": {
+    "nps": "4 pulg",
+    "schedule": "cédula 40",
+    "material": "A106 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "BE",
+    "dim_std": "B36.10M"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "10",
+   "uom": "und",
+   "attributes": {
+    "type": "ciega",
+    "nps": "4 pulg",
+    "class": "CL 300",
+    "face": "RTJ",
+    "material": "A105",
+    "dim_std": "B16.5"
+   }
+  },
+  {
+   "category": null,
+   "quantity": "48",
+   "uom": "und",
+   "attributes": {}
+  }
+ ],
+ "requirements": [
+  {
+   "kind": "TRANSPORT",
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ ]
+}

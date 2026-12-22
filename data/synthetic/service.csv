@@ -1,0 +1,11 @@
+service_id,code,name_es,uom,is_synthetic
+1,DEMO-SRV-PAINT-EPOXY,Pintura epóxica,M2,1
+2,DEMO-SRV-GALVANIZING,Galvanizado en caliente,KG,1
+3,DEMO-SRV-TRANSPORT,Transporte a destino,SERVICE,1
+4,DEMO-SRV-CERT-31,Emisión de certificado EN 10204 3.1,EA,1
+5,DEMO-SRV-CERT-32,Certificación EN 10204 3.2 con tercero,SERVICE,1
+6,DEMO-SRV-HYDROTEST,Prueba hidrostática,EA,1
+7,DEMO-SRV-PMI,Identificación positiva de material (PMI),EA,1
+8,DEMO-SRV-CUTTING,Corte de tubería,EA,1
+9,DEMO-SRV-BEVELING,Biselado de extremos,EA,1
+10,DEMO-SRV-PACKING,Embalaje especial,SERVICE,1

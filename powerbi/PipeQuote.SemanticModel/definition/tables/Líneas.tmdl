@@ -1,0 +1,93 @@
+/// Una fila por partida pedida.
+table 'Líneas'
+
+	/// Partidas pedidas por los clientes.
+	measure 'Líneas pedidas' = COUNTROWS('Líneas')
+		formatString: #,0
+
+	/// Partidas en las que una persona corrigió un dato o tomó una decisión.
+	measure 'Líneas con intervención' = SUM('Líneas'[Intervenida])
+		formatString: #,0
+
+	/// Partidas que nadie tuvo que tocar. La aprobación de la cotización siempre es de una persona.
+	measure '% sin intervención' = DIVIDE([Líneas pedidas] - [Líneas con intervención], [Líneas pedidas])
+		formatString: 0.0 %;-0.0 %;0.0 %
+
+	/// Excluidas de la cotización aprobada, con motivo.
+	measure 'Líneas no cotizadas' = CALCULATE([Líneas pedidas], KEEPFILTERS('Líneas'[Resultado] = "No cotizada"))
+		formatString: #,0
+
+	/// De las partidas interpretadas por un modelo real, las que una persona corrigió.
+	measure '% corregidas con IA' = DIVIDE(CALCULATE(SUM('Líneas'[Corregida]), 'Líneas'[ConIA] = 1), CALCULATE([Líneas pedidas], 'Líneas'[ConIA] = 1))
+		formatString: 0.0 %;-0.0 %;0.0 %
+
+	column 'IdLínea'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: line_id
+
+	column IdSolicitud
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: request_id
+
+	column IdCliente
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column IdFamilia
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: category_code
+
+	column Recibida
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: received_date
+
+	column Dictamen
+		dataType: string
+		summarizeBy: none
+		sourceColumn: verdict
+
+	column Resultado
+		dataType: string
+		summarizeBy: none
+		sourceColumn: outcome
+
+	column Intervenida
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: needed_person
+
+	column Corregida
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: was_corrected
+
+	column ConIA
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: is_live
+
+	partition 'Líneas' = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "fact_line.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"line_id", Int64.Type}, {"request_id", Int64.Type}, {"customer_id", Int64.Type}, {"category_code", type text}, {"received_date", type date}, {"verdict", type text}, {"outcome", type text}, {"needed_person", Int64.Type}, {"was_corrected", Int64.Type}, {"is_live", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

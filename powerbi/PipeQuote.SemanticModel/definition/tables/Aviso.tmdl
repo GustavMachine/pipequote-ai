@@ -1,0 +1,23 @@
+/// Rótulo que llevan todas las páginas.
+table Aviso
+
+	/// Dice si los datos son sintéticos.
+	measure 'Rótulo' = MAX(Aviso[Texto])
+
+	column Texto
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: notice
+
+	partition Aviso = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "about.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"notice", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

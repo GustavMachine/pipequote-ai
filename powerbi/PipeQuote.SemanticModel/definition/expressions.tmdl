@@ -1,0 +1,4 @@
+/// Carpeta con los CSV, terminada en barra. La rellena `pipequote.analytics.report`.
+expression Carpeta = "C:\PipeQuote\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+	annotation PBI_ResultType = Text

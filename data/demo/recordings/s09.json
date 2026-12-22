@@ -1,0 +1,219 @@
+{
+  "model": "HANDWRITTEN",
+  "recorded_at": "2026-12-18T14:05:00+00:00",
+  "prompt_version": "v1",
+  "content_hash": "fd0afcf255b2c6981d4e94b4fdbea769b7af138fc762f0d13ab1e2183395fa84",
+  "output": {
+    "items": [
+      {
+        "item_ref": "I1",
+        "category": "VALVE",
+        "description_raw": "Válvula compuerta 3\" CL300 RF A216 WCB trim 8 API 600",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R02",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R02",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "compuerta",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "compuerta"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "A216 WCB"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "trim 8",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "trim 8"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 600",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "API 600"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I2",
+        "category": "FLANGE",
+        "description_raw": "Brida ciega 3\" CL300 RF A105 B16.5",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R03",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R03",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "ciega",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "ciega"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "A105"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "B16.5"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I3",
+        "category": "PIPE",
+        "description_raw": "Tubo 8\" SCH 40 A106 Gr.B sin costura B36.10M",
+        "quantity_raw": {
+          "value": "36",
+          "evidence": {
+            "block_id": "D2-S1-R04",
+            "quote": "Cant.: 36"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R04",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "8\"",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "8\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "A106 Gr.B"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "B36.10M"
+            }
+          }
+        ]
+      }
+    ],
+    "requirements": [],
+    "unparsed_fragments": []
+  }
+}

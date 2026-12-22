@@ -1,0 +1,33 @@
+# Entorno
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Credenciales y datos locales: nunca se versionan
+.env
+.env.*
+!.env.example
+data/local/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.streamlit/secrets.toml
+
+# Power BI: ajustes locales y caché
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Sistema y editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Configuración local de herramientas
+.claude/

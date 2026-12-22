@@ -1,0 +1,108 @@
+{
+ "group": "sin-encabezado",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "A: 1 | B: Codo 90 LR 8\" cédula 40 ASTM A234 WPB BW B16.9 | C: 24 | D: pza"
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "A: 2 | B: Tee recta 6\" SCH 40 WPB BW ASME B16.9 | C: 6 | D: pza"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "A: 3 | B: Reducción concéntrica 4\" x 2\" cédula 40 A234 Gr. WPB BW B16.9 | C: 36 | D: EA"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "A: 4 | B: Válvula check tipo columpio 8\" clase 300 bridada RTJ A351 CF8M 316/PTFE API 6D | C: 6 | D: EA"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "A: 5 | B: Tubo 8\" SCH 80 ASTM A106 Gr. B sin costura BE ASME B36.10 | C: 36 | D: m"
+  }
+ ],
+ "items": [
+  {
+   "category": "ELBOW",
+   "quantity": "24",
+   "uom": "pza",
+   "attributes": {
+    "type": "90 LR",
+    "nps": "8\"",
+    "schedule": "cédula 40",
+    "material": "ASTM A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "6",
+   "uom": "pza",
+   "attributes": {
+    "type": "recta",
+    "nps": "6\"",
+    "schedule": "SCH 40",
+    "material": "WPB",
+    "ends": "BW",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "36",
+   "uom": "EA",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "cédula 40",
+    "material": "A234 Gr. WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "6",
+   "uom": "EA",
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "8\"",
+    "class": "clase 300",
+    "ends": "bridada",
+    "face": "RTJ",
+    "material": "A351 CF8M",
+    "trim": "316/PTFE",
+    "design_std": "API 6D"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "36",
+   "uom": "m",
+   "attributes": {
+    "nps": "8\"",
+    "schedule": "SCH 80",
+    "material": "ASTM A106 Gr. B",
+    "manufacture": "sin costura",
+    "ends": "BE",
+    "dim_std": "ASME B36.10"
+   }
+  }
+ ],
+ "requirements": []
+}

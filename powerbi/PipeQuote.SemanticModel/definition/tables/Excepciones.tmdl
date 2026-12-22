@@ -1,0 +1,84 @@
+/// Una fila por bloqueo o aviso abierto por el sistema.
+table Excepciones
+
+	/// Excepciones que impiden aprobar hasta que una persona las resuelve.
+	measure Bloqueos = CALCULATE(COUNTROWS(Excepciones), Causa[EsBloqueo] = 1)
+		formatString: #,0
+
+	/// Bloqueos sin resolver.
+	measure 'Bloqueos abiertos' = CALCULATE([Bloqueos], KEEPFILTERS(Excepciones[Estado] = "Abierta"))
+		formatString: #,0
+
+	/// Excepciones que no impiden aprobar.
+	measure Avisos = CALCULATE(COUNTROWS(Excepciones), Causa[EsBloqueo] = 0)
+		formatString: #,0
+
+	/// Mediana de horas corridas que estuvo abierto un bloqueo. No cuenta los que siguen abiertos.
+	measure 'Horas hasta resolver' = CALCULATE(DIVIDE(MEDIAN(Excepciones[MinutosHastaResolver]), 60), Causa[EsBloqueo] = 1)
+		formatString: #,0.0
+
+	column 'IdExcepción'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: exception_id
+
+	column IdSolicitud
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: request_id
+
+	column IdCliente
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column IdFamilia
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: category_code
+
+	column IdCausa
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: exception_code
+
+	column Abierta
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: opened_date
+
+	column Estado
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column MinutosHastaResolver
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: minutes_to_resolve
+
+	column ConIA
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: is_live
+
+	partition Excepciones = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "fact_exception.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"exception_id", Int64.Type}, {"request_id", Int64.Type}, {"customer_id", Int64.Type}, {"category_code", type text}, {"exception_code", type text}, {"opened_date", type date}, {"status", type text}, {"minutes_to_resolve", Int64.Type}, {"is_live", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,107 @@
+{
+ "group": "sin-encabezado",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "A: 1 | B: Tubo 4\" STD A106 Gr.B sin costura biselado B36.10M | C: 12 | D: m"
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "A: 2 | B: Brida WN 1 1/2\" 150# RTJ SCH 80 A105 ANSI B16.5 | C: 1 | D: pza"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "A: 3 | B: Codo 90° radio largo 4\" SCH 40 A403 WP316L BW B16.9 | C: 50 | D: pza"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "A: 4 | B: Te igual 2\" STD A234 WPB BW ASME B16.9 | C: 12 | D: und"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "A: 5 | B: Reducción concéntrica 4\" x 2\" cédula 40 A234 WPB BW B16.9 | C: 36 | D: und"
+  }
+ ],
+ "items": [
+  {
+   "category": "PIPE",
+   "quantity": "12",
+   "uom": "m",
+   "attributes": {
+    "nps": "4\"",
+    "schedule": "STD",
+    "material": "A106 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "biselado",
+    "dim_std": "B36.10M"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "1",
+   "uom": "pza",
+   "attributes": {
+    "type": "WN",
+    "nps": "1 1/2\"",
+    "class": "150#",
+    "face": "RTJ",
+    "schedule": "SCH 80",
+    "material": "A105",
+    "dim_std": "ANSI B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "50",
+   "uom": "pza",
+   "attributes": {
+    "type": "90° radio largo",
+    "nps": "4\"",
+    "schedule": "SCH 40",
+    "material": "A403 WP316L",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "12",
+   "uom": "und",
+   "attributes": {
+    "type": "igual",
+    "nps": "2\"",
+    "schedule": "STD",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "36",
+   "uom": "und",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "cédula 40",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

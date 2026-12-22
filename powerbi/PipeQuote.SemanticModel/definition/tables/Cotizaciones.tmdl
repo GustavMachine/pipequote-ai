@@ -1,0 +1,143 @@
+/// Una fila por versión de cotización.
+table Cotizaciones
+
+	/// Versiones de cotización, en cualquier estado.
+	measure Versiones = COUNTROWS(Cotizaciones)
+		formatString: #,0
+
+	/// Total con IGV. Vacío si hay más de una moneda: no se suman.
+	measure Importe = IF(HASONEVALUE(Cotizaciones[Moneda]), SUM(Cotizaciones[Total]))
+		formatString: #,0.00
+
+	/// Título con la moneda que se está mostrando.
+	measure 'Título de importe aprobado' = "Importe aprobado, con IGV (" & SELECTEDVALUE(Cotizaciones[Moneda], "elige una moneda") & ")"
+
+	/// Título con la moneda que se está mostrando.
+	measure 'Título de importe por aprobar' = "Importe por aprobar, con IGV (" & SELECTEDVALUE(Cotizaciones[Moneda], "elige una moneda") & ")"
+
+	/// Versiones aprobadas y vigentes.
+	measure 'Cotizaciones aprobadas' = CALCULATE([Versiones], Cotizaciones[Estado] = "Aprobada")
+		formatString: #,0
+
+	/// Total con IGV de las versiones aprobadas y vigentes. Vacío si hay más de una moneda.
+	measure 'Importe aprobado' = CALCULATE(IF(HASONEVALUE(Cotizaciones[Moneda]), SUM(Cotizaciones[Total])), Cotizaciones[Estado] = "Aprobada")
+		formatString: #,0.00
+
+	/// Importe aprobado antes de IGV.
+	measure 'Base imponible aprobada' = CALCULATE(IF(HASONEVALUE(Cotizaciones[Moneda]), SUM(Cotizaciones[BaseImponible])), Cotizaciones[Estado] = "Aprobada")
+		formatString: #,0.00
+
+	/// IGV de las versiones aprobadas.
+	measure 'IGV aprobado' = CALCULATE(IF(HASONEVALUE(Cotizaciones[Moneda]), SUM(Cotizaciones[IGV])), Cotizaciones[Estado] = "Aprobada")
+		formatString: #,0.00
+
+	/// Total con IGV de lo que espera aprobación.
+	measure 'Importe por aprobar' = CALCULATE(IF(HASONEVALUE(Cotizaciones[Moneda]), SUM(Cotizaciones[Total])), Cotizaciones[Estado] = "Pendiente de aprobar")
+		formatString: #,0.00
+
+	/// Descuentos de línea y global, antes de IGV.
+	measure 'Descuento aprobado' = CALCULATE(IF(HASONEVALUE(Cotizaciones[Moneda]), SUM(Cotizaciones[DescuentoLínea]) + SUM(Cotizaciones[DescuentoGlobal])), Cotizaciones[Estado] = "Aprobada")
+		formatString: #,0.00
+
+	/// Descuento entre importe bruto, en lo aprobado.
+	measure '% descuento' = DIVIDE([Descuento aprobado], CALCULATE(IF(HASONEVALUE(Cotizaciones[Moneda]), SUM(Cotizaciones[Bruto])), Cotizaciones[Estado] = "Aprobada"))
+		formatString: 0.00 %;-0.00 %;0.00 %
+
+	column 'IdCotización'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: quote_id
+
+	column 'Número'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: quote_number
+
+	column 'Versión'
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: version
+
+	column IdSolicitud
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: request_id
+
+	column IdCliente
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column Emitida
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: issue_date
+
+	column Estado
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column Moneda
+		dataType: string
+		summarizeBy: none
+		sourceColumn: currency
+
+	column Bruto
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: gross
+
+	column 'DescuentoLínea'
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: line_discount
+
+	column DescuentoGlobal
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: global_discount
+
+	column BaseImponible
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: taxable
+
+	column IGV
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: tax
+
+	column Total
+		dataType: decimal
+		isHidden
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: total
+
+	partition Cotizaciones = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "fact_quote.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"quote_id", Int64.Type}, {"quote_number", type text}, {"version", Int64.Type}, {"request_id", Int64.Type}, {"customer_id", Int64.Type}, {"issue_date", type date}, {"status", type text}, {"currency", type text}, {"gross", Currency.Type}, {"line_discount", Currency.Type}, {"global_discount", Currency.Type}, {"taxable", Currency.Type}, {"tax", Currency.Type}, {"total", Currency.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,78 @@
+{
+ "group": "lista",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "- 24 pza Válvula check tipo columpio 8\" clase 300 bridada RTJ ASTM A216 WCB trim #8 B16.34\n- 1 mts Tubería NPS 6 STD A106 Gr.B sin costura BE ASME B36.10\n- 10 und Brida slip on 2\" CL 300 RTJ A182 F316L B16.5\n- 6 pza Codo 90° radio largo NPS 6 XS ASTM A234 WPB BW B16.9"
+  },
+  {
+   "id": "D1-P1-B04",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  }
+ ],
+ "items": [
+  {
+   "category": "VALVE",
+   "quantity": "24",
+   "uom": "pza",
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "8\"",
+    "class": "clase 300",
+    "ends": "bridada",
+    "face": "RTJ",
+    "material": "ASTM A216 WCB",
+    "trim": "trim #8",
+    "design_std": "B16.34"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "1",
+   "uom": "mts",
+   "attributes": {
+    "nps": "NPS 6",
+    "schedule": "STD",
+    "material": "A106 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "BE",
+    "dim_std": "ASME B36.10"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "10",
+   "uom": "und",
+   "attributes": {
+    "type": "slip on",
+    "nps": "2\"",
+    "class": "CL 300",
+    "face": "RTJ",
+    "material": "A182 F316L",
+    "dim_std": "B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "6",
+   "uom": "pza",
+   "attributes": {
+    "type": "90° radio largo",
+    "nps": "NPS 6",
+    "schedule": "XS",
+    "material": "ASTM A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

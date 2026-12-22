@@ -1,0 +1,19 @@
+model Model
+	culture: es-PE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: es-PE
+
+	annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Aviso
+ref table Control
+ref table Fecha
+ref table Cliente
+ref table Familia
+ref table Causa
+ref table Solicitudes
+ref table 'Líneas'
+ref table Excepciones
+ref table Cotizaciones
+ref table Llamadas

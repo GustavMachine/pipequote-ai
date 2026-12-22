@@ -1,0 +1,264 @@
+{
+  "$defs": {
+    "BlockLocation": {
+      "additionalProperties": false,
+      "properties": {
+        "bbox": {
+          "anyOf": [
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Bbox"
+        },
+        "page_no": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "row_no": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sheet_name": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "page_no",
+        "sheet_name",
+        "row_no",
+        "bbox"
+      ],
+      "title": "BlockLocation",
+      "type": "object"
+    },
+    "DocumentBlock": {
+      "additionalProperties": false,
+      "properties": {
+        "block_id": {
+          "$ref": "#/$defs/Text"
+        },
+        "document_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "location": {
+          "$ref": "#/$defs/BlockLocation"
+        },
+        "text": {
+          "$ref": "#/$defs/Text"
+        },
+        "transcribed_by": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "block_id",
+        "document_id",
+        "location",
+        "text",
+        "transcribed_by"
+      ],
+      "title": "DocumentBlock",
+      "type": "object"
+    },
+    "ExceptionCode": {
+      "enum": [
+        "DOC_UNREADABLE",
+        "PAGE_WITHOUT_TEXT",
+        "FORMULA_WITHOUT_VALUE",
+        "EXTRACTION_INVALID",
+        "EVIDENCE_NOT_FOUND",
+        "UNREFERENCED_ROW",
+        "SOURCE_CONFLICT",
+        "MISSING_ATTRIBUTE",
+        "NO_CANDIDATE",
+        "MULTIPLE_EXACT",
+        "TECHNICAL_REVIEW",
+        "REQUIREMENT_UNMET",
+        "UOM_MISMATCH",
+        "NO_PRICE",
+        "PRICE_EXPIRED",
+        "CURRENCY_MISMATCH",
+        "DISCOUNT_OVER_LIMIT",
+        "STOCK_UNKNOWN",
+        "STOCK_INSUFFICIENT",
+        "SUSPICIOUS_CONTENT",
+        "DOCUMENT_NOTICE"
+      ],
+      "title": "ExceptionCode",
+      "type": "string"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "ParseStatus": {
+      "enum": [
+        "OK",
+        "PARTIAL",
+        "FAILED"
+      ],
+      "title": "ParseStatus",
+      "type": "string"
+    },
+    "ParseWarning": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ExceptionCode"
+        },
+        "detail": {
+          "$ref": "#/$defs/Text"
+        },
+        "document_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "location": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BlockLocation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "code",
+        "document_id",
+        "location",
+        "detail"
+      ],
+      "title": "ParseWarning",
+      "type": "object"
+    },
+    "ParsedDocument": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "page_count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Page Count"
+        },
+        "status": {
+          "$ref": "#/$defs/ParseStatus"
+        }
+      },
+      "required": [
+        "document_id",
+        "status",
+        "page_count"
+      ],
+      "title": "ParsedDocument",
+      "type": "object"
+    },
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "blocks": {
+      "items": {
+        "$ref": "#/$defs/DocumentBlock"
+      },
+      "title": "Blocks",
+      "type": "array"
+    },
+    "contract": {
+      "const": "DocumentBlocks",
+      "default": "DocumentBlocks",
+      "title": "Contract",
+      "type": "string"
+    },
+    "documents": {
+      "items": {
+        "$ref": "#/$defs/ParsedDocument"
+      },
+      "title": "Documents",
+      "type": "array"
+    },
+    "request_id": {
+      "$ref": "#/$defs/Id"
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    },
+    "warnings": {
+      "items": {
+        "$ref": "#/$defs/ParseWarning"
+      },
+      "title": "Warnings",
+      "type": "array"
+    }
+  },
+  "required": [
+    "request_id",
+    "documents",
+    "blocks",
+    "warnings"
+  ],
+  "title": "DocumentBlocks",
+  "type": "object"
+}

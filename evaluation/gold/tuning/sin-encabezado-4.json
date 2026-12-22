@@ -1,0 +1,108 @@
+{
+ "group": "sin-encabezado",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "A: 1 | B: Reducción excéntrica 4\" x 2\" cédula 40 A234 WPB BW B16.9 | C: 10 | D: und"
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "A: 2 | B: Válvula bola 4\" 150# flanged RF ASTM A216 WCB trim 8 API 6D | C: 4 | D: EA"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "A: 3 | B: Tubería 2 1/2\" STD A106 Gr.B sin costura BE B36.10M | C: 24 | D: m"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "A: 4 | B: Brida ciega 1 1/2\" CL 300 RF A105 B16.5 | C: 50 | D: pza"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "A: 5 | B: Codo 90 LR NPS 6 XS ASTM A234 WPB BW B16.9 | C: 10 | D: und"
+  }
+ ],
+ "items": [
+  {
+   "category": "REDUCER",
+   "quantity": "10",
+   "uom": "und",
+   "attributes": {
+    "type": "excéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "cédula 40",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "4",
+   "uom": "EA",
+   "attributes": {
+    "type": "bola",
+    "nps": "4\"",
+    "class": "150#",
+    "ends": "flanged",
+    "face": "RF",
+    "material": "ASTM A216 WCB",
+    "trim": "trim 8",
+    "design_std": "API 6D"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "24",
+   "uom": "m",
+   "attributes": {
+    "nps": "2 1/2\"",
+    "schedule": "STD",
+    "material": "A106 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "BE",
+    "dim_std": "B36.10M"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "50",
+   "uom": "pza",
+   "attributes": {
+    "type": "ciega",
+    "nps": "1 1/2\"",
+    "class": "CL 300",
+    "face": "RF",
+    "material": "A105",
+    "dim_std": "B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "10",
+   "uom": "und",
+   "attributes": {
+    "type": "90 LR",
+    "nps": "NPS 6",
+    "schedule": "XS",
+    "material": "ASTM A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

@@ -1,0 +1,67 @@
+{
+ "group": "prosa",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Hola, necesitamos para una parada de planta 6 de reducción excéntrica 4\" x 2\" XS A234 WPB BW B16.9; también 2 de válvula globo 4\" CL 300 flanged RF ASTM A216 WCB 316/PTFE B16.34, y por último 4 de tubería 6\" SCH. 80 ASTM A106 Gr. B SMLS BE ASME B36.10. Entrega en 15 días."
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  }
+ ],
+ "items": [
+  {
+   "category": "REDUCER",
+   "quantity": "6",
+   "uom": null,
+   "attributes": {
+    "type": "excéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "XS",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "2",
+   "uom": null,
+   "attributes": {
+    "type": "globo",
+    "nps": "4\"",
+    "class": "CL 300",
+    "ends": "flanged",
+    "face": "RF",
+    "material": "ASTM A216 WCB",
+    "trim": "316/PTFE",
+    "design_std": "B16.34"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "4",
+   "uom": null,
+   "attributes": {
+    "nps": "6\"",
+    "schedule": "SCH. 80",
+    "material": "ASTM A106 Gr. B",
+    "manufacture": "SMLS",
+    "ends": "BE",
+    "dim_std": "ASME B36.10"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "kind": "DELIVERY",
+   "items": [
+    1,
+    2,
+    3
+   ]
+  }
+ ]
+}

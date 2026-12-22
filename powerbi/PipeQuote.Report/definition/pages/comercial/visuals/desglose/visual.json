@@ -1,0 +1,133 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "desglose",
+  "position": {
+    "x": 646,
+    "y": 448,
+    "z": 12000,
+    "height": 256,
+    "width": 614,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cotizaciones"
+                    }
+                  },
+                  "Property": "Moneda"
+                }
+              },
+              "queryRef": "Cotizaciones.Moneda",
+              "nativeQueryRef": "Moneda"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cotizaciones"
+                    }
+                  },
+                  "Property": "Descuento aprobado"
+                }
+              },
+              "queryRef": "Cotizaciones.Descuento aprobado",
+              "nativeQueryRef": "Descuento aprobado",
+              "displayName": "Descuento"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cotizaciones"
+                    }
+                  },
+                  "Property": "Base imponible aprobada"
+                }
+              },
+              "queryRef": "Cotizaciones.Base imponible aprobada",
+              "nativeQueryRef": "Base imponible aprobada",
+              "displayName": "Base imponible"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cotizaciones"
+                    }
+                  },
+                  "Property": "IGV aprobado"
+                }
+              },
+              "queryRef": "Cotizaciones.IGV aprobado",
+              "nativeQueryRef": "IGV aprobado",
+              "displayName": "IGV"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Cotizaciones"
+                    }
+                  },
+                  "Property": "Importe aprobado"
+                }
+              },
+              "queryRef": "Cotizaciones.Importe aprobado",
+              "nativeQueryRef": "Importe aprobado",
+              "displayName": "Total"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Del descuento al total aprobado'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Del descuento al total aprobado'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

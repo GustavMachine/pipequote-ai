@@ -1,0 +1,129 @@
+{
+ "group": "tabla",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Ítem | Descripción | Cant. | Und."
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Ítem: 1 | Descripción: Reducción concéntrica 6\" x 4\" SCH. 80 A234 WPB BW B16.9 | Cant.: 4 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Ítem: 2 | Descripción: Válvula bola 4 pulg clase 300 flanged RTJ A216 WCB 316/PTFE B16.34 | Cant.: 1 | Und.: EA"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Ítem: 3 | Descripción: Tubería 2 1/2\" STD A106 Gr.B sin costura BE ASME B36.10 | Cant.: 120 | Und.: m"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Ítem: 4 | Descripción: Brida slip on DN 100 CL150 RF ASTM A105 B16.5 | Cant.: 10 | Und.: EA"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Ítem: 5 | Descripción: Codo 90 LR 4\" SCH 80 ASTM A234 WPB BW B16.9 | Cant.: 1 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R07",
+   "text": "Ítem: 6 | Descripción: Te recta 4\" SCH 40 A234 WPB soldable a tope ASME B16.9 | Cant.: 6 | Und.: pza"
+  }
+ ],
+ "items": [
+  {
+   "category": "REDUCER",
+   "quantity": "4",
+   "uom": "und",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "6\"",
+    "nps_2": "4\"",
+    "schedule": "SCH. 80",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "1",
+   "uom": "EA",
+   "attributes": {
+    "type": "bola",
+    "nps": "4 pulg",
+    "class": "clase 300",
+    "ends": "flanged",
+    "face": "RTJ",
+    "material": "A216 WCB",
+    "trim": "316/PTFE",
+    "design_std": "B16.34"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "120",
+   "uom": "m",
+   "attributes": {
+    "nps": "2 1/2\"",
+    "schedule": "STD",
+    "material": "A106 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "BE",
+    "dim_std": "ASME B36.10"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "10",
+   "uom": "EA",
+   "attributes": {
+    "type": "slip on",
+    "nps": "DN 100",
+    "class": "CL150",
+    "face": "RF",
+    "material": "ASTM A105",
+    "dim_std": "B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "1",
+   "uom": "und",
+   "attributes": {
+    "type": "90 LR",
+    "nps": "4\"",
+    "schedule": "SCH 80",
+    "material": "ASTM A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "6",
+   "uom": "pza",
+   "attributes": {
+    "type": "recta",
+    "nps": "4\"",
+    "schedule": "SCH 40",
+    "material": "A234 WPB",
+    "ends": "soldable a tope",
+    "dim_std": "ASME B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

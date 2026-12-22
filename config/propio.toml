@@ -1,0 +1,17 @@
+# Configuración para trabajar con correos, catálogo y precios propios. Se abre con abrir.cmd.
+# Todo queda en data/local/, que Git ignora. Las rutas parten de la raíz del proyecto.
+
+# RULES: lee tablas y listas en este equipo, sin red, clave ni costo. No entiende frases.
+# LIVE: envía el texto de cada solicitud a OpenAI y gasta saldo, con los límites de models.toml.
+mode = "RULES"
+
+# Sin catálogo, clientes ni casos ficticios.
+own_data = true
+
+[storage]
+database = "data/local/propio/app.db"
+originals = "data/local/propio/originales"
+
+[quote]
+currency = "USD"
+validity_days = 10

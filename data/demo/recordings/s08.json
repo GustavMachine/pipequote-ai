@@ -1,0 +1,7072 @@
+{
+  "model": "HANDWRITTEN",
+  "recorded_at": "2026-12-18T14:05:00+00:00",
+  "prompt_version": "v1",
+  "content_hash": "ad968dafbb8f386c79564dda90a0e44600ffd9cd3f807871d1fb476708a4a4c6",
+  "output": {
+    "items": [
+      {
+        "item_ref": "I1",
+        "category": "PIPE",
+        "description_raw": "Tubo 1 1/2\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "24",
+          "evidence": {
+            "block_id": "D2-S1-R03",
+            "quote": "Cant.: 24"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R03",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "1 1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I2",
+        "category": "PIPE",
+        "description_raw": "Tubo 1 1/2\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "36",
+          "evidence": {
+            "block_id": "D2-S1-R04",
+            "quote": "Cant.: 36"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R04",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "1 1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I3",
+        "category": "PIPE",
+        "description_raw": "Tubo 1 1/4\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "48",
+          "evidence": {
+            "block_id": "D2-S1-R05",
+            "quote": "Cant.: 48"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R05",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1 1/4\"",
+            "evidence": {
+              "block_id": "D2-S1-R05",
+              "quote": "1 1/4\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R05",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R05",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R05",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I4",
+        "category": "PIPE",
+        "description_raw": "Tubo 1 1/4\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "60",
+          "evidence": {
+            "block_id": "D2-S1-R06",
+            "quote": "Cant.: 60"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R06",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1 1/4\"",
+            "evidence": {
+              "block_id": "D2-S1-R06",
+              "quote": "1 1/4\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R06",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R06",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R06",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I5",
+        "category": "PIPE",
+        "description_raw": "Tubo 1\" SCH 160 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "12",
+          "evidence": {
+            "block_id": "D2-S1-R07",
+            "quote": "Cant.: 12"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R07",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R07",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 160",
+            "evidence": {
+              "block_id": "D2-S1-R07",
+              "quote": "SCH 160"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R07",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R07",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I6",
+        "category": "PIPE",
+        "description_raw": "Tubo 1\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "24",
+          "evidence": {
+            "block_id": "D2-S1-R08",
+            "quote": "Cant.: 24"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R08",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I7",
+        "category": "PIPE",
+        "description_raw": "Tubo 1\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "36",
+          "evidence": {
+            "block_id": "D2-S1-R09",
+            "quote": "Cant.: 36"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R09",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R09",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R09",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R09",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R09",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I8",
+        "category": "PIPE",
+        "description_raw": "Tubo 10\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "48",
+          "evidence": {
+            "block_id": "D2-S1-R10",
+            "quote": "Cant.: 48"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R10",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "10\"",
+            "evidence": {
+              "block_id": "D2-S1-R10",
+              "quote": "10\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R10",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R10",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R10",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I9",
+        "category": "PIPE",
+        "description_raw": "Tubo 10\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "60",
+          "evidence": {
+            "block_id": "D2-S1-R11",
+            "quote": "Cant.: 60"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R11",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "10\"",
+            "evidence": {
+              "block_id": "D2-S1-R11",
+              "quote": "10\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R11",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R11",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R11",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I10",
+        "category": "PIPE",
+        "description_raw": "Tubo 12\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "12",
+          "evidence": {
+            "block_id": "D2-S1-R12",
+            "quote": "Cant.: 12"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R12",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "12\"",
+            "evidence": {
+              "block_id": "D2-S1-R12",
+              "quote": "12\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R12",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R12",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R12",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R08",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I11",
+        "category": "PIPE",
+        "description_raw": "Tubo 12\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "24",
+          "evidence": {
+            "block_id": "D2-S1-R13",
+            "quote": "Cant.: 24"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R13",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "12\"",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "12\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I12",
+        "category": "PIPE",
+        "description_raw": "Tubo 12\" STD sin costura B36.10M",
+        "quantity_raw": {
+          "value": "36",
+          "evidence": {
+            "block_id": "D2-S1-R14",
+            "quote": "Cant.: 36"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R14",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "12\"",
+            "evidence": {
+              "block_id": "D2-S1-R14",
+              "quote": "12\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "STD",
+            "evidence": {
+              "block_id": "D2-S1-R14",
+              "quote": "STD"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R14",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R14",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I13",
+        "category": "PIPE",
+        "description_raw": "Tubo 1/2\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "48",
+          "evidence": {
+            "block_id": "D2-S1-R15",
+            "quote": "Cant.: 48"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R15",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R15",
+              "quote": "1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R15",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R15",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R15",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I14",
+        "category": "PIPE",
+        "description_raw": "Tubo 1/2\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "60",
+          "evidence": {
+            "block_id": "D2-S1-R16",
+            "quote": "Cant.: 60"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R16",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R16",
+              "quote": "1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R16",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R16",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R16",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I15",
+        "category": "PIPE",
+        "description_raw": "Tubo 2 1/2\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "12",
+          "evidence": {
+            "block_id": "D2-S1-R17",
+            "quote": "Cant.: 12"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R17",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "2 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R17",
+              "quote": "2 1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R17",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R17",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R17",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R13",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I16",
+        "category": "PIPE",
+        "description_raw": "Tubo 2 1/2\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "24",
+          "evidence": {
+            "block_id": "D2-S1-R18",
+            "quote": "Cant.: 24"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R18",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "2 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "2 1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I17",
+        "category": "PIPE",
+        "description_raw": "Tubo 2\" SCH 160 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "36",
+          "evidence": {
+            "block_id": "D2-S1-R19",
+            "quote": "Cant.: 36"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R19",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R19",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 160",
+            "evidence": {
+              "block_id": "D2-S1-R19",
+              "quote": "SCH 160"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R19",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R19",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I18",
+        "category": "PIPE",
+        "description_raw": "Tubo 2\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "48",
+          "evidence": {
+            "block_id": "D2-S1-R20",
+            "quote": "Cant.: 48"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R20",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R20",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R20",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R20",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R20",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I19",
+        "category": "PIPE",
+        "description_raw": "Tubo 2\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "60",
+          "evidence": {
+            "block_id": "D2-S1-R21",
+            "quote": "Cant.: 60"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R21",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R21",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R21",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R21",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R21",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I20",
+        "category": "PIPE",
+        "description_raw": "Tubo 3\" SCH 160 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "12",
+          "evidence": {
+            "block_id": "D2-S1-R22",
+            "quote": "Cant.: 12"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R22",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R22",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 160",
+            "evidence": {
+              "block_id": "D2-S1-R22",
+              "quote": "SCH 160"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R22",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R22",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R18",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I21",
+        "category": "PIPE",
+        "description_raw": "Tubo 3\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "24",
+          "evidence": {
+            "block_id": "D2-S1-R23",
+            "quote": "Cant.: 24"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R23",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I22",
+        "category": "PIPE",
+        "description_raw": "Tubo 3\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "36",
+          "evidence": {
+            "block_id": "D2-S1-R24",
+            "quote": "Cant.: 36"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R24",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R24",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R24",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R24",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R24",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I23",
+        "category": "PIPE",
+        "description_raw": "Tubo 3/4\" SCH 40 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "48",
+          "evidence": {
+            "block_id": "D2-S1-R25",
+            "quote": "Cant.: 48"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R25",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "3/4\"",
+            "evidence": {
+              "block_id": "D2-S1-R25",
+              "quote": "3/4\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R25",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R25",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R25",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I24",
+        "category": "PIPE",
+        "description_raw": "Tubo 3/4\" SCH 80 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "60",
+          "evidence": {
+            "block_id": "D2-S1-R26",
+            "quote": "Cant.: 60"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R26",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "3/4\"",
+            "evidence": {
+              "block_id": "D2-S1-R26",
+              "quote": "3/4\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R26",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R26",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R26",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I25",
+        "category": "PIPE",
+        "description_raw": "Tubo 4\" SCH 160 sin costura B36.10M",
+        "quantity_raw": {
+          "value": "12",
+          "evidence": {
+            "block_id": "D2-S1-R27",
+            "quote": "Cant.: 12"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R27",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R27",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 160",
+            "evidence": {
+              "block_id": "D2-S1-R27",
+              "quote": "SCH 160"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R27",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R27",
+              "quote": "B36.10M"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R23",
+              "quote": "Material: A106 Gr.B"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I26",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 1\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R29",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R29",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I27",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 1 1/2\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R30",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R30",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R30",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R30",
+              "quote": "1 1/2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R30",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R30",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R30",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I28",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 1 1/2\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R31",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R31",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R31",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R31",
+              "quote": "1 1/2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R31",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R31",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R31",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I29",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 1\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "4",
+          "evidence": {
+            "block_id": "D2-S1-R32",
+            "quote": "Cant.: 4"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R32",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R32",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R32",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R32",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R32",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R32",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I30",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 10\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "5",
+          "evidence": {
+            "block_id": "D2-S1-R33",
+            "quote": "Cant.: 5"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R33",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R33",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "10\"",
+            "evidence": {
+              "block_id": "D2-S1-R33",
+              "quote": "10\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R33",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R33",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R33",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R29",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I31",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 10\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "6",
+          "evidence": {
+            "block_id": "D2-S1-R34",
+            "quote": "Cant.: 6"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R34",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "10\"",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "10\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I32",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 12\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "7",
+          "evidence": {
+            "block_id": "D2-S1-R35",
+            "quote": "Cant.: 7"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R35",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R35",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "12\"",
+            "evidence": {
+              "block_id": "D2-S1-R35",
+              "quote": "12\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R35",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R35",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R35",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I33",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 12\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R36",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R36",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R36",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "12\"",
+            "evidence": {
+              "block_id": "D2-S1-R36",
+              "quote": "12\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R36",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R36",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R36",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I34",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 1/2\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "9",
+          "evidence": {
+            "block_id": "D2-S1-R37",
+            "quote": "Cant.: 9"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R37",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R37",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R37",
+              "quote": "1/2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R37",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R37",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R37",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I35",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 1/2\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R38",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R38",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R38",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R38",
+              "quote": "1/2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R38",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R38",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R38",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R34",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I36",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 2\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R39",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R39",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I37",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 2\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R40",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R40",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R40",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R40",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R40",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R40",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R40",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I38",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 3\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "4",
+          "evidence": {
+            "block_id": "D2-S1-R41",
+            "quote": "Cant.: 4"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R41",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R41",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R41",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R41",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R41",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R41",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I39",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 3\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "5",
+          "evidence": {
+            "block_id": "D2-S1-R42",
+            "quote": "Cant.: 5"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R42",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R42",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R42",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R42",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R42",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R42",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I40",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 3/4\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "6",
+          "evidence": {
+            "block_id": "D2-S1-R43",
+            "quote": "Cant.: 6"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R43",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R43",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3/4\"",
+            "evidence": {
+              "block_id": "D2-S1-R43",
+              "quote": "3/4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R43",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R43",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R43",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R39",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I41",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 3/4\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "7",
+          "evidence": {
+            "block_id": "D2-S1-R44",
+            "quote": "Cant.: 7"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R44",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3/4\"",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "3/4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I42",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 4\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R45",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R45",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R45",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R45",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R45",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R45",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R45",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I43",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 4\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "9",
+          "evidence": {
+            "block_id": "D2-S1-R46",
+            "quote": "Cant.: 9"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R46",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R46",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R46",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R46",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R46",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R46",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I44",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 6\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R47",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R47",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R47",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "6\"",
+            "evidence": {
+              "block_id": "D2-S1-R47",
+              "quote": "6\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R47",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R47",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R47",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I45",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 6\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R48",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R48",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R48",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "6\"",
+            "evidence": {
+              "block_id": "D2-S1-R48",
+              "quote": "6\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R48",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R48",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R48",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R44",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I46",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 6\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R49",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R49",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "6\"",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "6\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I47",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 8\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "4",
+          "evidence": {
+            "block_id": "D2-S1-R50",
+            "quote": "Cant.: 4"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R50",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R50",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "8\"",
+            "evidence": {
+              "block_id": "D2-S1-R50",
+              "quote": "8\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R50",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R50",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R50",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I48",
+        "category": "FLANGE",
+        "description_raw": "Brida BL 8\" CL300 RF B16.5",
+        "quantity_raw": {
+          "value": "5",
+          "evidence": {
+            "block_id": "D2-S1-R51",
+            "quote": "Cant.: 5"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R51",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "BL",
+            "evidence": {
+              "block_id": "D2-S1-R51",
+              "quote": "BL"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "8\"",
+            "evidence": {
+              "block_id": "D2-S1-R51",
+              "quote": "8\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R51",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R51",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R51",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I49",
+        "category": "FLANGE",
+        "description_raw": "Brida SO 1\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "6",
+          "evidence": {
+            "block_id": "D2-S1-R52",
+            "quote": "Cant.: 6"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R52",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "SO",
+            "evidence": {
+              "block_id": "D2-S1-R52",
+              "quote": "SO"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R52",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R52",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R52",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R52",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I50",
+        "category": "FLANGE",
+        "description_raw": "Brida SO 1 1/2\" CL150 RF B16.5",
+        "quantity_raw": {
+          "value": "7",
+          "evidence": {
+            "block_id": "D2-S1-R53",
+            "quote": "Cant.: 7"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R53",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "SO",
+            "evidence": {
+              "block_id": "D2-S1-R53",
+              "quote": "SO"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R53",
+              "quote": "1 1/2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R53",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R53",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R53",
+              "quote": "B16.5"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R49",
+              "quote": "Material: A105"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I51",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 1 1/2\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R55",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R55",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "1 1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I52",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 1\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "9",
+          "evidence": {
+            "block_id": "D2-S1-R56",
+            "quote": "Cant.: 9"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R56",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R56",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R56",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R56",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R56",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R56",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I53",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 10\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R57",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R57",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R57",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "10\"",
+            "evidence": {
+              "block_id": "D2-S1-R57",
+              "quote": "10\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R57",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R57",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R57",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I54",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 12\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R58",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R58",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R58",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "12\"",
+            "evidence": {
+              "block_id": "D2-S1-R58",
+              "quote": "12\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R58",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R58",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R58",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I55",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 1/2\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R59",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R59",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R59",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R59",
+              "quote": "1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R59",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R59",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R59",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R55",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I56",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 2\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "4",
+          "evidence": {
+            "block_id": "D2-S1-R60",
+            "quote": "Cant.: 4"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R60",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I57",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 3\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "5",
+          "evidence": {
+            "block_id": "D2-S1-R61",
+            "quote": "Cant.: 5"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R61",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R61",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R61",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R61",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R61",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R61",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I58",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 3/4\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "6",
+          "evidence": {
+            "block_id": "D2-S1-R62",
+            "quote": "Cant.: 6"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R62",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R62",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3/4\"",
+            "evidence": {
+              "block_id": "D2-S1-R62",
+              "quote": "3/4\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R62",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R62",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R62",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I59",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 4\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "7",
+          "evidence": {
+            "block_id": "D2-S1-R63",
+            "quote": "Cant.: 7"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R63",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R63",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R63",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R63",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R63",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R63",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I60",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 6\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R64",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R64",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R64",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "6\"",
+            "evidence": {
+              "block_id": "D2-S1-R64",
+              "quote": "6\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R64",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R64",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R64",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R60",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I61",
+        "category": "ELBOW",
+        "description_raw": "Codo 45 LR 8\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "9",
+          "evidence": {
+            "block_id": "D2-S1-R65",
+            "quote": "Cant.: 9"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R65",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "45 LR",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "45 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "8\"",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "8\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I62",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 1 1/2\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R66",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R66",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R66",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R66",
+              "quote": "1 1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R66",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R66",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R66",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I63",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 1 1/2\" SCH 80 BW B16.9",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R67",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R67",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R67",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1 1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R67",
+              "quote": "1 1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R67",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R67",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R67",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I64",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 1\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R68",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R68",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R68",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R68",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R68",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R68",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R68",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I65",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 1\" SCH 80 BW B16.9",
+        "quantity_raw": {
+          "value": "4",
+          "evidence": {
+            "block_id": "D2-S1-R69",
+            "quote": "Cant.: 4"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R69",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R69",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1\"",
+            "evidence": {
+              "block_id": "D2-S1-R69",
+              "quote": "1\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R69",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R69",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R69",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R65",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I66",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 10\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "5",
+          "evidence": {
+            "block_id": "D2-S1-R70",
+            "quote": "Cant.: 5"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R70",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "10\"",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "10\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I67",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 10\" SCH 80 BW B16.9",
+        "quantity_raw": {
+          "value": "6",
+          "evidence": {
+            "block_id": "D2-S1-R71",
+            "quote": "Cant.: 6"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R71",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R71",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "10\"",
+            "evidence": {
+              "block_id": "D2-S1-R71",
+              "quote": "10\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R71",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R71",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R71",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I68",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 12\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "7",
+          "evidence": {
+            "block_id": "D2-S1-R72",
+            "quote": "Cant.: 7"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R72",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R72",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "12\"",
+            "evidence": {
+              "block_id": "D2-S1-R72",
+              "quote": "12\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R72",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R72",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R72",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I69",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 12\" SCH 80 BW B16.9",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R73",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R73",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R73",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "12\"",
+            "evidence": {
+              "block_id": "D2-S1-R73",
+              "quote": "12\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R73",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R73",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R73",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I70",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 1/2\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "9",
+          "evidence": {
+            "block_id": "D2-S1-R74",
+            "quote": "Cant.: 9"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R74",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R74",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R74",
+              "quote": "1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R74",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R74",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R74",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R70",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I71",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 1/2\" SCH 80 BW B16.9",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R75",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R75",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "1/2\"",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "1/2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I72",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 2\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R76",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R76",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R76",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R76",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R76",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R76",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R76",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I73",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 2\" SCH 80 BW B16.9",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R77",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R77",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R77",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R77",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R77",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R77",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R77",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I74",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 3\" SCH 40 BW B16.9",
+        "quantity_raw": {
+          "value": "4",
+          "evidence": {
+            "block_id": "D2-S1-R78",
+            "quote": "Cant.: 4"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R78",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R78",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R78",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 40",
+            "evidence": {
+              "block_id": "D2-S1-R78",
+              "quote": "SCH 40"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R78",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R78",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I75",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 3\" SCH 80 BW B16.9",
+        "quantity_raw": {
+          "value": "5",
+          "evidence": {
+            "block_id": "D2-S1-R79",
+            "quote": "Cant.: 5"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R79",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R79",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R79",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R79",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R79",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R79",
+              "quote": "B16.9"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R75",
+              "quote": "Material: A234 WPB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I76",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 2\" CL150 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "6",
+          "evidence": {
+            "block_id": "D2-S1-R81",
+            "quote": "Cant.: 6"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R81",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I77",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 2\" CL150 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "7",
+          "evidence": {
+            "block_id": "D2-S1-R82",
+            "quote": "Cant.: 7"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R82",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R82",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R82",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R82",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R82",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R82",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R82",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R82",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I78",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 2\" CL300 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R83",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R83",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R83",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R83",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R83",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R83",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R83",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R83",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R83",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I79",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 2\" CL300 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "9",
+          "evidence": {
+            "block_id": "D2-S1-R84",
+            "quote": "Cant.: 9"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R84",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R84",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R84",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R84",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R84",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R84",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R84",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R84",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I80",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 3\" CL150 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R85",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R85",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R85",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R85",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R85",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R85",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R85",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R85",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R85",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R81",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I81",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 3\" CL150 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R86",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R86",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I82",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 3\" CL300 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R87",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R87",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R87",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R87",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R87",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R87",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R87",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R87",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R87",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I83",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 3\" CL300 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "4",
+          "evidence": {
+            "block_id": "D2-S1-R88",
+            "quote": "Cant.: 4"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R88",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R88",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R88",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R88",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R88",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R88",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R88",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R88",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I84",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 4\" CL150 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "5",
+          "evidence": {
+            "block_id": "D2-S1-R89",
+            "quote": "Cant.: 5"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R89",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R89",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R89",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R89",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R89",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R89",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R89",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R89",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I85",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 4\" CL150 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "6",
+          "evidence": {
+            "block_id": "D2-S1-R90",
+            "quote": "Cant.: 6"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R90",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R90",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R90",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R90",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R90",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R90",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R90",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R90",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R86",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I86",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 4\" CL300 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "7",
+          "evidence": {
+            "block_id": "D2-S1-R91",
+            "quote": "Cant.: 7"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R91",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I87",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 4\" CL300 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R92",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R92",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R92",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R92",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R92",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R92",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R92",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R92",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R92",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I88",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 6\" CL150 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "9",
+          "evidence": {
+            "block_id": "D2-S1-R93",
+            "quote": "Cant.: 9"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R93",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R93",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "6\"",
+            "evidence": {
+              "block_id": "D2-S1-R93",
+              "quote": "6\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R93",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R93",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R93",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R93",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R93",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I89",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 6\" CL150 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R94",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R94",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R94",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "6\"",
+            "evidence": {
+              "block_id": "D2-S1-R94",
+              "quote": "6\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R94",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R94",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R94",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R94",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R94",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I90",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 6\" CL300 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R95",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R95",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R95",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "6\"",
+            "evidence": {
+              "block_id": "D2-S1-R95",
+              "quote": "6\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R95",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R95",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R95",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R95",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R95",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R91",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I91",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 6\" CL300 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R96",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R96",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "6\"",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "6\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I92",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 8\" CL150 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "4",
+          "evidence": {
+            "block_id": "D2-S1-R97",
+            "quote": "Cant.: 4"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R97",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R97",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "8\"",
+            "evidence": {
+              "block_id": "D2-S1-R97",
+              "quote": "8\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R97",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R97",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R97",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R97",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R97",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I93",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 8\" CL150 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "5",
+          "evidence": {
+            "block_id": "D2-S1-R98",
+            "quote": "Cant.: 5"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R98",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R98",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "8\"",
+            "evidence": {
+              "block_id": "D2-S1-R98",
+              "quote": "8\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R98",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R98",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R98",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R98",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R98",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I94",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 8\" CL300 RF paso total 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "6",
+          "evidence": {
+            "block_id": "D2-S1-R99",
+            "quote": "Cant.: 6"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R99",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R99",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "8\"",
+            "evidence": {
+              "block_id": "D2-S1-R99",
+              "quote": "8\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R99",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R99",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso total",
+            "evidence": {
+              "block_id": "D2-S1-R99",
+              "quote": "paso total"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R99",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R99",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I95",
+        "category": "VALVE",
+        "description_raw": "Válvula bola 8\" CL300 RF paso reducido 316/PTFE API 608",
+        "quantity_raw": {
+          "value": "7",
+          "evidence": {
+            "block_id": "D2-S1-R100",
+            "quote": "Cant.: 7"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R100",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "bola",
+            "evidence": {
+              "block_id": "D2-S1-R100",
+              "quote": "bola"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "8\"",
+            "evidence": {
+              "block_id": "D2-S1-R100",
+              "quote": "8\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R100",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R100",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "bore",
+            "value_raw": "paso reducido",
+            "evidence": {
+              "block_id": "D2-S1-R100",
+              "quote": "paso reducido"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "316/PTFE",
+            "evidence": {
+              "block_id": "D2-S1-R100",
+              "quote": "316/PTFE"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 608",
+            "evidence": {
+              "block_id": "D2-S1-R100",
+              "quote": "API 608"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R96",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I96",
+        "category": "VALVE",
+        "description_raw": "Válvula check tipo columpio 2\" CL150 RF trim 8 API 594",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R101",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R101",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "check tipo columpio",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "check tipo columpio"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "trim 8",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "trim 8"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 594",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "API 594"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I97",
+        "category": "VALVE",
+        "description_raw": "Válvula check tipo columpio 2\" CL300 RF trim 8 API 594",
+        "quantity_raw": {
+          "value": "9",
+          "evidence": {
+            "block_id": "D2-S1-R102",
+            "quote": "Cant.: 9"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R102",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "check tipo columpio",
+            "evidence": {
+              "block_id": "D2-S1-R102",
+              "quote": "check tipo columpio"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "2\"",
+            "evidence": {
+              "block_id": "D2-S1-R102",
+              "quote": "2\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R102",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R102",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "trim 8",
+            "evidence": {
+              "block_id": "D2-S1-R102",
+              "quote": "trim 8"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 594",
+            "evidence": {
+              "block_id": "D2-S1-R102",
+              "quote": "API 594"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I98",
+        "category": "VALVE",
+        "description_raw": "Válvula check tipo columpio 3\" CL150 RF trim 8 API 594",
+        "quantity_raw": {
+          "value": "10",
+          "evidence": {
+            "block_id": "D2-S1-R103",
+            "quote": "Cant.: 10"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R103",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "check tipo columpio",
+            "evidence": {
+              "block_id": "D2-S1-R103",
+              "quote": "check tipo columpio"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R103",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R103",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R103",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "trim 8",
+            "evidence": {
+              "block_id": "D2-S1-R103",
+              "quote": "trim 8"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 594",
+            "evidence": {
+              "block_id": "D2-S1-R103",
+              "quote": "API 594"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I99",
+        "category": "VALVE",
+        "description_raw": "Válvula check tipo columpio 3\" CL300 RF trim 8 API 594",
+        "quantity_raw": {
+          "value": "2",
+          "evidence": {
+            "block_id": "D2-S1-R104",
+            "quote": "Cant.: 2"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R104",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "check tipo columpio",
+            "evidence": {
+              "block_id": "D2-S1-R104",
+              "quote": "check tipo columpio"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R104",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL300",
+            "evidence": {
+              "block_id": "D2-S1-R104",
+              "quote": "CL300"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R104",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "trim 8",
+            "evidence": {
+              "block_id": "D2-S1-R104",
+              "quote": "trim 8"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 594",
+            "evidence": {
+              "block_id": "D2-S1-R104",
+              "quote": "API 594"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I100",
+        "category": "VALVE",
+        "description_raw": "Válvula check tipo columpio 4\" CL150 RF trim 8 API 594",
+        "quantity_raw": {
+          "value": "3",
+          "evidence": {
+            "block_id": "D2-S1-R105",
+            "quote": "Cant.: 3"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R105",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "check tipo columpio",
+            "evidence": {
+              "block_id": "D2-S1-R105",
+              "quote": "check tipo columpio"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R105",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R105",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R105",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "trim",
+            "value_raw": "trim 8",
+            "evidence": {
+              "block_id": "D2-S1-R105",
+              "quote": "trim 8"
+            }
+          },
+          {
+            "code": "design_std",
+            "value_raw": "API 594",
+            "evidence": {
+              "block_id": "D2-S1-R105",
+              "quote": "API 594"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A216 WCB",
+            "evidence": {
+              "block_id": "D2-S1-R101",
+              "quote": "Material: A216 WCB"
+            }
+          }
+        ]
+      }
+    ],
+    "requirements": [],
+    "unparsed_fragments": []
+  }
+}

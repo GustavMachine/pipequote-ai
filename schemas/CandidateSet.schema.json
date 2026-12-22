@@ -1,0 +1,292 @@
+{
+  "$defs": {
+    "AttributeCode": {
+      "description": "Atributos técnicos reconocidos. El orden es el de presentación.",
+      "enum": [
+        "type",
+        "nps",
+        "nps_2",
+        "class",
+        "schedule",
+        "material",
+        "manufacture",
+        "ends",
+        "face",
+        "trim",
+        "bore",
+        "operation",
+        "design_std",
+        "dim_std",
+        "certificate",
+        "brand"
+      ],
+      "title": "AttributeCode",
+      "type": "string"
+    },
+    "Candidate": {
+      "additionalProperties": false,
+      "properties": {
+        "attributes": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Text"
+          },
+          "propertyNames": {
+            "$ref": "#/$defs/AttributeCode"
+          },
+          "title": "Attributes",
+          "type": "object"
+        },
+        "description": {
+          "$ref": "#/$defs/Text"
+        },
+        "is_synthetic": {
+          "title": "Is Synthetic",
+          "type": "boolean"
+        },
+        "price": {
+          "$ref": "#/$defs/PriceInfo"
+        },
+        "product_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "sku": {
+          "$ref": "#/$defs/Text"
+        },
+        "stock": {
+          "$ref": "#/$defs/StockInfo"
+        },
+        "uom": {
+          "$ref": "#/$defs/Uom"
+        }
+      },
+      "required": [
+        "product_id",
+        "sku",
+        "description",
+        "uom",
+        "attributes",
+        "price",
+        "stock",
+        "is_synthetic"
+      ],
+      "title": "Candidate",
+      "type": "object"
+    },
+    "Currency": {
+      "enum": [
+        "USD",
+        "PEN"
+      ],
+      "title": "Currency",
+      "type": "string"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "PriceInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "currency": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Currency"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/PriceStatus"
+        },
+        "unit_price_e4": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UnitPriceE4"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "valid_to": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Valid To"
+        }
+      },
+      "required": [
+        "status",
+        "currency",
+        "unit_price_e4",
+        "valid_to"
+      ],
+      "title": "PriceInfo",
+      "type": "object"
+    },
+    "PriceStatus": {
+      "enum": [
+        "VALID",
+        "EXPIRED",
+        "MISSING"
+      ],
+      "title": "PriceStatus",
+      "type": "string"
+    },
+    "SearchInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "filters": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Text"
+          },
+          "propertyNames": {
+            "$ref": "#/$defs/Text"
+          },
+          "title": "Filters",
+          "type": "object"
+        },
+        "limit": {
+          "$ref": "#/$defs/Id"
+        },
+        "strategy": {
+          "$ref": "#/$defs/SearchStrategy"
+        },
+        "truncated": {
+          "title": "Truncated",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "strategy",
+        "filters",
+        "limit",
+        "truncated"
+      ],
+      "title": "SearchInfo",
+      "type": "object"
+    },
+    "SearchStrategy": {
+      "enum": [
+        "ATTRIBUTES",
+        "ALIAS"
+      ],
+      "title": "SearchStrategy",
+      "type": "string"
+    },
+    "StockInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "as_of": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Timestamp"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quantity_e3": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Quantity E3"
+        },
+        "status": {
+          "$ref": "#/$defs/StockStatus"
+        }
+      },
+      "required": [
+        "status",
+        "quantity_e3",
+        "as_of"
+      ],
+      "title": "StockInfo",
+      "type": "object"
+    },
+    "StockStatus": {
+      "enum": [
+        "KNOWN",
+        "STALE",
+        "UNKNOWN"
+      ],
+      "title": "StockStatus",
+      "type": "string"
+    },
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "Timestamp": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "UnitPriceE4": {
+      "description": "Precio sin IGV, en diezmilésimos",
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "Uom": {
+      "enum": [
+        "EA",
+        "M",
+        "KG",
+        "M2",
+        "SERVICE"
+      ],
+      "title": "Uom",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/Candidate"
+      },
+      "title": "Candidates",
+      "type": "array"
+    },
+    "contract": {
+      "const": "CandidateSet",
+      "default": "CandidateSet",
+      "title": "Contract",
+      "type": "string"
+    },
+    "line_id": {
+      "$ref": "#/$defs/Id"
+    },
+    "search": {
+      "$ref": "#/$defs/SearchInfo"
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "line_id",
+    "search",
+    "candidates"
+  ],
+  "title": "CandidateSet",
+  "type": "object"
+}

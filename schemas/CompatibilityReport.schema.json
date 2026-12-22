@@ -1,0 +1,259 @@
+{
+  "$defs": {
+    "AttributeCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "attribute_code": {
+          "$ref": "#/$defs/AttributeCode"
+        },
+        "criticality": {
+          "$ref": "#/$defs/Criticality"
+        },
+        "equivalence_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "offered": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "requested": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "result": {
+          "$ref": "#/$defs/CheckResult"
+        }
+      },
+      "required": [
+        "attribute_code",
+        "criticality",
+        "requested",
+        "offered",
+        "result",
+        "equivalence_id"
+      ],
+      "title": "AttributeCheck",
+      "type": "object"
+    },
+    "AttributeCode": {
+      "description": "Atributos técnicos reconocidos. El orden es el de presentación.",
+      "enum": [
+        "type",
+        "nps",
+        "nps_2",
+        "class",
+        "schedule",
+        "material",
+        "manufacture",
+        "ends",
+        "face",
+        "trim",
+        "bore",
+        "operation",
+        "design_std",
+        "dim_std",
+        "certificate",
+        "brand"
+      ],
+      "title": "AttributeCode",
+      "type": "string"
+    },
+    "CandidateResult": {
+      "additionalProperties": false,
+      "properties": {
+        "checks": {
+          "items": {
+            "$ref": "#/$defs/AttributeCheck"
+          },
+          "minItems": 1,
+          "title": "Checks",
+          "type": "array"
+        },
+        "product_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "rank": {
+          "$ref": "#/$defs/Id"
+        },
+        "reasons": {
+          "items": {
+            "$ref": "#/$defs/Text"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "verdict": {
+          "$ref": "#/$defs/Verdict"
+        }
+      },
+      "required": [
+        "product_id",
+        "verdict",
+        "rank",
+        "checks",
+        "reasons"
+      ],
+      "title": "CandidateResult",
+      "type": "object"
+    },
+    "CheckResult": {
+      "enum": [
+        "MATCH",
+        "EQUIVALENT",
+        "NOT_COMPARABLE",
+        "MISMATCH",
+        "UNKNOWN"
+      ],
+      "title": "CheckResult",
+      "type": "string"
+    },
+    "Criticality": {
+      "enum": [
+        "CRITICAL",
+        "CONTROLLED",
+        "INFORMATIVE"
+      ],
+      "title": "Criticality",
+      "type": "string"
+    },
+    "ExceptionCode": {
+      "enum": [
+        "DOC_UNREADABLE",
+        "PAGE_WITHOUT_TEXT",
+        "FORMULA_WITHOUT_VALUE",
+        "EXTRACTION_INVALID",
+        "EVIDENCE_NOT_FOUND",
+        "UNREFERENCED_ROW",
+        "SOURCE_CONFLICT",
+        "MISSING_ATTRIBUTE",
+        "NO_CANDIDATE",
+        "MULTIPLE_EXACT",
+        "TECHNICAL_REVIEW",
+        "REQUIREMENT_UNMET",
+        "UOM_MISMATCH",
+        "NO_PRICE",
+        "PRICE_EXPIRED",
+        "CURRENCY_MISMATCH",
+        "DISCOUNT_OVER_LIMIT",
+        "STOCK_UNKNOWN",
+        "STOCK_INSUFFICIENT",
+        "SUSPICIOUS_CONTENT",
+        "DOCUMENT_NOTICE"
+      ],
+      "title": "ExceptionCode",
+      "type": "string"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "RaisedException": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/ExceptionCode"
+        },
+        "is_blocking": {
+          "title": "Is Blocking",
+          "type": "boolean"
+        },
+        "owner_role": {
+          "$ref": "#/$defs/Role"
+        }
+      },
+      "required": [
+        "code",
+        "is_blocking",
+        "owner_role"
+      ],
+      "title": "RaisedException",
+      "type": "object"
+    },
+    "Role": {
+      "enum": [
+        "SALES",
+        "TECHNICAL",
+        "APPROVER"
+      ],
+      "title": "Role",
+      "type": "string"
+    },
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "Verdict": {
+      "enum": [
+        "EXACT",
+        "REVIEW_REQUIRED",
+        "INSUFFICIENT_DATA",
+        "INCOMPATIBLE"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "contract": {
+      "const": "CompatibilityReport",
+      "default": "CompatibilityReport",
+      "title": "Contract",
+      "type": "string"
+    },
+    "engine_version": {
+      "$ref": "#/$defs/Text"
+    },
+    "exceptions": {
+      "items": {
+        "$ref": "#/$defs/RaisedException"
+      },
+      "title": "Exceptions",
+      "type": "array"
+    },
+    "line_id": {
+      "$ref": "#/$defs/Id"
+    },
+    "results": {
+      "items": {
+        "$ref": "#/$defs/CandidateResult"
+      },
+      "title": "Results",
+      "type": "array"
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "line_id",
+    "engine_version",
+    "results",
+    "exceptions"
+  ],
+  "title": "CompatibilityReport",
+  "type": "object"
+}

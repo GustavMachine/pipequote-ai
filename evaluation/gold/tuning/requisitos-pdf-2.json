@@ -1,0 +1,147 @@
+{
+ "group": "requisitos-pdf",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Para las bridas se requiere certificado EN 10204 3.1. Incluir flete hasta la obra en Ilo."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-P1-B01",
+   "text": "Item | Descripción | Cantidad | Unidad"
+  },
+  {
+   "id": "D2-P1-B02",
+   "text": "Item: 1 | Descripción: Válvula check tipo columpio 2 1/2\" 150# flanged RF A216 WCB 316/PTFE API 600 | Cantidad: 50 | Unidad: EA"
+  },
+  {
+   "id": "D2-P1-B03",
+   "text": "Item: 2 | Descripción: Tubo 8\" STD A106 Gr.B SMLS BE ASME B36.10 | Cantidad: 10 | Unidad: m"
+  },
+  {
+   "id": "D2-P1-B04",
+   "text": "Item: 3 | Descripción: Brida slip on 2\" 150# RF A182 F316L ANSI B16.5 | Cantidad: 120 | Unidad: EA"
+  },
+  {
+   "id": "D2-P1-B05",
+   "text": "Item: 4 | Descripción: Codo 90° radio largo 2\" STD A403 WP316L BW B16.9 | Cantidad: 50 | Unidad: und"
+  },
+  {
+   "id": "D2-P1-B06",
+   "text": "Item: 5 | Descripción: Te recta 6\" cédula 40 A234 WPB BW ASME B16.9 | Cantidad: 50 | Unidad: EA"
+  },
+  {
+   "id": "D2-P1-B07",
+   "text": "Item: 6 | Descripción: Reducción concéntrica 4\" x 2\" SCH. 80 A234 Gr. WPB BW B16.9 | Cantidad: 120 | Unidad: und"
+  }
+ ],
+ "items": [
+  {
+   "category": "VALVE",
+   "quantity": "50",
+   "uom": "EA",
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "2 1/2\"",
+    "class": "150#",
+    "ends": "flanged",
+    "face": "RF",
+    "material": "A216 WCB",
+    "trim": "316/PTFE",
+    "design_std": "API 600"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "10",
+   "uom": "m",
+   "attributes": {
+    "nps": "8\"",
+    "schedule": "STD",
+    "material": "A106 Gr.B",
+    "manufacture": "SMLS",
+    "ends": "BE",
+    "dim_std": "ASME B36.10"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "120",
+   "uom": "EA",
+   "attributes": {
+    "type": "slip on",
+    "nps": "2\"",
+    "class": "150#",
+    "face": "RF",
+    "material": "A182 F316L",
+    "dim_std": "ANSI B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "50",
+   "uom": "und",
+   "attributes": {
+    "type": "90° radio largo",
+    "nps": "2\"",
+    "schedule": "STD",
+    "material": "A403 WP316L",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "50",
+   "uom": "EA",
+   "attributes": {
+    "type": "recta",
+    "nps": "6\"",
+    "schedule": "cédula 40",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "120",
+   "uom": "und",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "SCH. 80",
+    "material": "A234 Gr. WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "kind": "CERTIFICATE",
+   "items": [
+    3
+   ]
+  },
+  {
+   "kind": "TRANSPORT",
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ ]
+}

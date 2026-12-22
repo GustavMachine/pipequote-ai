@@ -1,0 +1,76 @@
+/// Una fila por solicitud recibida.
+table Solicitudes
+
+	/// Solicitudes recibidas en el periodo.
+	measure 'Solicitudes recibidas' = COUNTROWS(Solicitudes)
+		formatString: #,0
+
+	/// Con al menos una cotización aprobada y sin cambios pendientes.
+	measure 'Solicitudes cotizadas' = CALCULATE([Solicitudes recibidas], KEEPFILTERS(Solicitudes[Estado] = "Cotizada"))
+		formatString: #,0
+
+	/// Todavía sin cotización aprobada, o reabiertas.
+	measure 'Solicitudes abiertas' = CALCULATE([Solicitudes recibidas], KEEPFILTERS(Solicitudes[Estado] <> "Cotizada"))
+		formatString: #,0
+
+	/// Solicitudes cotizadas entre recibidas.
+	measure '% cotizadas' = DIVIDE([Solicitudes cotizadas], [Solicitudes recibidas])
+		formatString: 0.0 %;-0.0 %;0.0 %
+
+	/// Mediana de horas corridas, noches y feriados incluidos, entre la recepción y la primera aprobación. No cuenta las que siguen sin aprobar.
+	measure 'Horas hasta aprobar' = DIVIDE(MEDIAN(Solicitudes[MinutosHastaAprobar]), 60)
+		formatString: #,0.0
+
+	column IdSolicitud
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: request_id
+
+	column IdCliente
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column Recibida
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: received_date
+
+	column Estado
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column MinutosHastaAprobar
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: minutes_to_approval
+
+	column ConIA
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: is_live
+
+	column 'EsSintética'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition Solicitudes = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "fact_request.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"request_id", Int64.Type}, {"customer_id", Int64.Type}, {"received_date", type date}, {"status", type text}, {"minutes_to_approval", Int64.Type}, {"is_live", Int64.Type}, {"is_synthetic", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

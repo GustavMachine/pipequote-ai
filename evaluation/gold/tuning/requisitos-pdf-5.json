@@ -1,0 +1,147 @@
+{
+ "group": "requisitos-pdf",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Para las bridas se requiere certificado EN 10204 3.1. Solicitamos un descuento de 10 % por volumen."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-P1-B01",
+   "text": "Item | Descripción | Cantidad | Unidad"
+  },
+  {
+   "id": "D2-P1-B02",
+   "text": "Item: 1 | Descripción: Tubería 6\" cédula 40 A53 Gr.B sin costura biselado ASME B36.10 | Cantidad: 50 | Unidad: m"
+  },
+  {
+   "id": "D2-P1-B03",
+   "text": "Item: 2 | Descripción: Brida slip on 2\" CL 300 RF A182 F316L ANSI B16.5 | Cantidad: 120 | Unidad: EA"
+  },
+  {
+   "id": "D2-P1-B04",
+   "text": "Item: 3 | Descripción: Codo 45 LR NPS 6 SCH 40 A403 WP316L BW B16.9 | Cantidad: 50 | Unidad: pza"
+  },
+  {
+   "id": "D2-P1-B05",
+   "text": "Item: 4 | Descripción: Tee recta 2\" XS WPB BW ASME B16.9 | Cantidad: 6 | Unidad: EA"
+  },
+  {
+   "id": "D2-P1-B06",
+   "text": "Item: 5 | Descripción: Reducción concéntrica 6\" x 4\" SCH 40 A234 WPB BW B16.9 | Cantidad: 4 | Unidad: und"
+  },
+  {
+   "id": "D2-P1-B07",
+   "text": "Item: 6 | Descripción: Válvula check tipo columpio 4 pulg CL150 bridada RTJ A351 CF8M trim #8 API 6D | Cantidad: 24 | Unidad: pza"
+  }
+ ],
+ "items": [
+  {
+   "category": "PIPE",
+   "quantity": "50",
+   "uom": "m",
+   "attributes": {
+    "nps": "6\"",
+    "schedule": "cédula 40",
+    "material": "A53 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "biselado",
+    "dim_std": "ASME B36.10"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "120",
+   "uom": "EA",
+   "attributes": {
+    "type": "slip on",
+    "nps": "2\"",
+    "class": "CL 300",
+    "face": "RF",
+    "material": "A182 F316L",
+    "dim_std": "ANSI B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "50",
+   "uom": "pza",
+   "attributes": {
+    "type": "45 LR",
+    "nps": "NPS 6",
+    "schedule": "SCH 40",
+    "material": "A403 WP316L",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "6",
+   "uom": "EA",
+   "attributes": {
+    "type": "recta",
+    "nps": "2\"",
+    "schedule": "XS",
+    "material": "WPB",
+    "ends": "BW",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "4",
+   "uom": "und",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "6\"",
+    "nps_2": "4\"",
+    "schedule": "SCH 40",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "24",
+   "uom": "pza",
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "4 pulg",
+    "class": "CL150",
+    "ends": "bridada",
+    "face": "RTJ",
+    "material": "A351 CF8M",
+    "trim": "trim #8",
+    "design_std": "API 6D"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "kind": "CERTIFICATE",
+   "items": [
+    2
+   ]
+  },
+  {
+   "kind": "DISCOUNT_REQUEST",
+   "items": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ ]
+}

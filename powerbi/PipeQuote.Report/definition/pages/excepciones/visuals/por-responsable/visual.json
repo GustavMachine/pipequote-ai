@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "por-responsable",
+  "position": {
+    "x": 646,
+    "y": 448,
+    "z": 11000,
+    "height": 256,
+    "width": 614,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Causa"
+                    }
+                  },
+                  "Property": "Responsable"
+                }
+              },
+              "queryRef": "Causa.Responsable",
+              "nativeQueryRef": "Responsable"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Causa"
+                    }
+                  },
+                  "Property": "Causa"
+                }
+              },
+              "queryRef": "Causa.Causa",
+              "nativeQueryRef": "Causa"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Excepciones"
+                    }
+                  },
+                  "Property": "Bloqueos"
+                }
+              },
+              "queryRef": "Excepciones.Bloqueos",
+              "nativeQueryRef": "Bloqueos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Excepciones"
+                    }
+                  },
+                  "Property": "Bloqueos abiertos"
+                }
+              },
+              "queryRef": "Excepciones.Bloqueos abiertos",
+              "nativeQueryRef": "Bloqueos abiertos",
+              "displayName": "Sin resolver"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Excepciones"
+                    }
+                  },
+                  "Property": "Horas hasta resolver"
+                }
+              },
+              "queryRef": "Excepciones.Horas hasta resolver",
+              "nativeQueryRef": "Horas hasta resolver",
+              "displayName": "Horas"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Excepciones"
+                  }
+                },
+                "Property": "Bloqueos"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Quién tiene que resolver'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Quién tiene que resolver'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

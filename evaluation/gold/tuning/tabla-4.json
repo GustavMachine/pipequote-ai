@@ -1,0 +1,130 @@
+{
+ "group": "tabla",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Ítem | Descripción | Cant. | Und."
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Ítem: 1 | Descripción: Tee igual 6\" XS WPB soldable a tope ASME B16.9 | Cant.: 36 | Und.: pza"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Ítem: 2 | Descripción: Reducción excéntrica 6\" x 4\" STD A234 WPB BW B16.9 | Cant.: 12 | Und.: EA"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Ítem: 3 | Descripción: Válvula check tipo columpio NPS 6 600 LB bridada RTJ ASTM A216 WCB trim 8 B16.34 | Cant.: 36 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Ítem: 4 | Descripción: Tubería 1 1/2\" cédula 40 A53 Gr.B SMLS biselado ASME B36.10 | Cant.: 10 | Und.: m"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Ítem: 5 | Descripción: Brida WN DN 100 150# RF STD A105 B16.5 | Cant.: 6 | Und.: EA"
+  },
+  {
+   "id": "D2-S1-R07",
+   "text": "Ítem: 6 | Descripción: Codo 90° radio largo 2\" SCH 40 A403 WP316L BW B16.9 | Cant.: 10 | Und.: pza"
+  }
+ ],
+ "items": [
+  {
+   "category": "TEE",
+   "quantity": "36",
+   "uom": "pza",
+   "attributes": {
+    "type": "igual",
+    "nps": "6\"",
+    "schedule": "XS",
+    "material": "WPB",
+    "ends": "soldable a tope",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "12",
+   "uom": "EA",
+   "attributes": {
+    "type": "excéntrica",
+    "nps": "6\"",
+    "nps_2": "4\"",
+    "schedule": "STD",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "36",
+   "uom": "und",
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "NPS 6",
+    "class": "600 LB",
+    "ends": "bridada",
+    "face": "RTJ",
+    "material": "ASTM A216 WCB",
+    "trim": "trim 8",
+    "design_std": "B16.34"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "10",
+   "uom": "m",
+   "attributes": {
+    "nps": "1 1/2\"",
+    "schedule": "cédula 40",
+    "material": "A53 Gr.B",
+    "manufacture": "SMLS",
+    "ends": "biselado",
+    "dim_std": "ASME B36.10"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "6",
+   "uom": "EA",
+   "attributes": {
+    "type": "WN",
+    "nps": "DN 100",
+    "class": "150#",
+    "face": "RF",
+    "schedule": "STD",
+    "material": "A105",
+    "dim_std": "B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "10",
+   "uom": "pza",
+   "attributes": {
+    "type": "90° radio largo",
+    "nps": "2\"",
+    "schedule": "SCH 40",
+    "material": "A403 WP316L",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

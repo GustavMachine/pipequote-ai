@@ -1,0 +1,376 @@
+{
+  "$defs": {
+    "BasisPoints": {
+      "description": "1 % = 100",
+      "maximum": 10000,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "Currency": {
+      "enum": [
+        "USD",
+        "PEN"
+      ],
+      "title": "Currency",
+      "type": "string"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "Issuer": {
+      "additionalProperties": false,
+      "description": "Empresa que cotiza, tal como figura en el documento.",
+      "properties": {
+        "address": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "contact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name": {
+          "$ref": "#/$defs/Text"
+        },
+        "tax_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "tax_id",
+        "address",
+        "contact"
+      ],
+      "title": "Issuer",
+      "type": "object"
+    },
+    "Minor": {
+      "description": "Importe en centésimos",
+      "minimum": 0,
+      "type": "integer"
+    },
+    "PriceOrigin": {
+      "enum": [
+        "PRICE_LIST",
+        "MANUAL"
+      ],
+      "title": "PriceOrigin",
+      "type": "string"
+    },
+    "PricedLine": {
+      "additionalProperties": false,
+      "properties": {
+        "customer_description": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "description": {
+          "$ref": "#/$defs/Text"
+        },
+        "discount_bp": {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        "discount_minor": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Minor"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "gross_minor": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Minor"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "line_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "line_no": {
+          "$ref": "#/$defs/Id"
+        },
+        "net_minor": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Minor"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "price_origin": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PriceOrigin"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quantity_e3": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/QuantityE3"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/QuoteLineStatus"
+        },
+        "unit_price_e4": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UnitPriceE4"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "uom": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Uom"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "line_id",
+        "line_no",
+        "status",
+        "description",
+        "quantity_e3",
+        "uom",
+        "unit_price_e4",
+        "price_origin",
+        "gross_minor",
+        "discount_bp",
+        "discount_minor",
+        "net_minor",
+        "note"
+      ],
+      "title": "PricedLine",
+      "type": "object"
+    },
+    "QuantityE3": {
+      "description": "Cantidad en milésimos",
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "QuoteLineStatus": {
+      "enum": [
+        "QUOTED",
+        "NOT_QUOTED"
+      ],
+      "title": "QuoteLineStatus",
+      "type": "string"
+    },
+    "TaxBreakdown": {
+      "additionalProperties": false,
+      "properties": {
+        "igv_bp": {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        "igv_minor": {
+          "$ref": "#/$defs/Minor"
+        },
+        "ipm_bp": {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        "ipm_minor": {
+          "$ref": "#/$defs/Minor"
+        },
+        "tax_minor": {
+          "$ref": "#/$defs/Minor"
+        }
+      },
+      "required": [
+        "igv_bp",
+        "ipm_bp",
+        "tax_minor",
+        "ipm_minor",
+        "igv_minor"
+      ],
+      "title": "TaxBreakdown",
+      "type": "object"
+    },
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "UnitPriceE4": {
+      "description": "Precio sin IGV, en diezmilésimos",
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "Uom": {
+      "enum": [
+        "EA",
+        "M",
+        "KG",
+        "M2",
+        "SERVICE"
+      ],
+      "title": "Uom",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Comprueba que las sumas cuadren. Los redondeos son responsabilidad del cálculo (F3).",
+  "properties": {
+    "contract": {
+      "const": "PricedQuote",
+      "default": "PricedQuote",
+      "title": "Contract",
+      "type": "string"
+    },
+    "currency": {
+      "$ref": "#/$defs/Currency"
+    },
+    "customer_name": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Text"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "global_discount_bp": {
+      "$ref": "#/$defs/BasisPoints"
+    },
+    "global_discount_minor": {
+      "$ref": "#/$defs/Minor"
+    },
+    "is_synthetic": {
+      "title": "Is Synthetic",
+      "type": "boolean"
+    },
+    "issue_date": {
+      "format": "date",
+      "title": "Issue Date",
+      "type": "string"
+    },
+    "issuer": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Issuer"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "lines": {
+      "items": {
+        "$ref": "#/$defs/PricedLine"
+      },
+      "title": "Lines",
+      "type": "array"
+    },
+    "quote_number": {
+      "$ref": "#/$defs/Text"
+    },
+    "quote_version": {
+      "$ref": "#/$defs/Id"
+    },
+    "subtotal_minor": {
+      "$ref": "#/$defs/Minor"
+    },
+    "tax": {
+      "$ref": "#/$defs/TaxBreakdown"
+    },
+    "taxable_minor": {
+      "$ref": "#/$defs/Minor"
+    },
+    "total_minor": {
+      "$ref": "#/$defs/Minor"
+    },
+    "valid_until": {
+      "format": "date",
+      "title": "Valid Until",
+      "type": "string"
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "quote_number",
+    "quote_version",
+    "issuer",
+    "customer_name",
+    "currency",
+    "issue_date",
+    "valid_until",
+    "lines",
+    "subtotal_minor",
+    "global_discount_bp",
+    "global_discount_minor",
+    "taxable_minor",
+    "tax",
+    "total_minor",
+    "is_synthetic"
+  ],
+  "title": "PricedQuote",
+  "type": "object"
+}

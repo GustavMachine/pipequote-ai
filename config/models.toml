@@ -1,0 +1,39 @@
+# Modelos y límites de la extracción. Precios en USD por millón de tokens, nivel estándar.
+# Fuente: https://developers.openai.com/api/docs/pricing, consultada el 19/12/2026.
+# Son decisiones de partida: ningún modelo se ha medido todavía en esta tarea.
+
+[extraction]
+base_model = "gpt-6-luna"
+escalation_model = "gpt-6.1-terra"
+reasoning_effort = "low"
+timeout_seconds = 300
+max_output_tokens = 40_000
+# Una solicitud mayor no se envía: se captura a mano o se divide antes de cargarla.
+max_input_chars = 120_000
+# Gasto máximo en 24 horas. La cuenta de OpenAI debería tener además su propio límite.
+daily_budget_usd = "2.00"
+
+[models."gpt-6-luna"]
+input = "0.10"
+cached_input = "0.01"
+cache_write = "0.125"
+output = "0.50"
+
+[models."gpt-6.1-terra"]
+input = "1.00"
+cached_input = "0.05"
+cache_write = "1.25"
+output = "5.00"
+
+# Estos dos no cobran aparte la escritura en caché: cuenta como entrada normal.
+[models."gpt-5.4-nano"]
+input = "0.20"
+cached_input = "0.02"
+cache_write = "0.20"
+output = "1.25"
+
+[models."gpt-4o-mini"]
+input = "0.15"
+cached_input = "0.075"
+cache_write = "0.15"
+output = "0.60"

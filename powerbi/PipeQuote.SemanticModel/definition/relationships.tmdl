@@ -1,0 +1,51 @@
+relationship 00000001-0000-4000-8000-000000000000
+	fromColumn: Solicitudes.Recibida
+	toColumn: Fecha.Fecha
+
+relationship 00000002-0000-4000-8000-000000000000
+	fromColumn: Solicitudes.IdCliente
+	toColumn: Cliente.IdCliente
+
+relationship 00000003-0000-4000-8000-000000000000
+	fromColumn: 'Líneas'.Recibida
+	toColumn: Fecha.Fecha
+
+relationship 00000004-0000-4000-8000-000000000000
+	fromColumn: 'Líneas'.IdCliente
+	toColumn: Cliente.IdCliente
+
+relationship 00000005-0000-4000-8000-000000000000
+	fromColumn: Excepciones.Abierta
+	toColumn: Fecha.Fecha
+
+relationship 00000006-0000-4000-8000-000000000000
+	fromColumn: Excepciones.IdCliente
+	toColumn: Cliente.IdCliente
+
+relationship 00000007-0000-4000-8000-000000000000
+	fromColumn: Cotizaciones.Emitida
+	toColumn: Fecha.Fecha
+
+relationship 00000008-0000-4000-8000-000000000000
+	fromColumn: Cotizaciones.IdCliente
+	toColumn: Cliente.IdCliente
+
+relationship 00000009-0000-4000-8000-000000000000
+	fromColumn: Llamadas.'Día'
+	toColumn: Fecha.Fecha
+
+relationship 00000010-0000-4000-8000-000000000000
+	fromColumn: Llamadas.IdCliente
+	toColumn: Cliente.IdCliente
+
+relationship 00000011-0000-4000-8000-000000000000
+	fromColumn: 'Líneas'.IdFamilia
+	toColumn: Familia.IdFamilia
+
+relationship 00000012-0000-4000-8000-000000000000
+	fromColumn: Excepciones.IdFamilia
+	toColumn: Familia.IdFamilia
+
+relationship 00000013-0000-4000-8000-000000000000
+	fromColumn: Excepciones.IdCausa
+	toColumn: Causa.IdCausa

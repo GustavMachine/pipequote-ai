@@ -1,0 +1,120 @@
+{
+ "group": "dificiles",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Importante: el ítem 1 debe ser en SCH 160."
+  },
+  {
+   "id": "D1-P1-B04",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Ítem | Descripción | Cant. | Und."
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Ítem: 1 | Descripción: Reducción excéntrica 8\" x 6\" SCH 80 A234 Gr. WPB BW B16.9 | Cant.: 12 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Ítem: 2 | Descripción: Válvula compuerta 2\" CL 300 bridada RF ASTM A216 WCB trim #8 API 6D | Cant.: 120 | Und.: und"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Ítem: 3 | Descripción: Tubo 6\" cédula 40 A106 Gr.B sin costura biselado ASME B36.10 | Cant.: 6 | Und.: m"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Ítem: 4 | Descripción: Brida WN 4\" 150# RF XS A105 ANSI B16.5 | Cant.: 50 | Und.: EA"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Ítem: 5 | Descripción: Codo 90° radio largo 2 1/2\" STD A234 WPB BW B16.9 | Cant.: 2 | Und.: pza"
+  }
+ ],
+ "items": [
+  {
+   "category": "REDUCER",
+   "quantity": "12",
+   "uom": "und",
+   "attributes": {
+    "type": "excéntrica",
+    "nps": "8\"",
+    "nps_2": "6\"",
+    "schedule": [
+     "SCH 80",
+     "SCH 160"
+    ],
+    "material": "A234 Gr. WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "120",
+   "uom": "und",
+   "attributes": {
+    "type": "compuerta",
+    "nps": "2\"",
+    "class": "CL 300",
+    "ends": "bridada",
+    "face": "RF",
+    "material": "ASTM A216 WCB",
+    "trim": "trim #8",
+    "design_std": "API 6D"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "6",
+   "uom": "m",
+   "attributes": {
+    "nps": "6\"",
+    "schedule": "cédula 40",
+    "material": "A106 Gr.B",
+    "manufacture": "sin costura",
+    "ends": "biselado",
+    "dim_std": "ASME B36.10"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "50",
+   "uom": "EA",
+   "attributes": {
+    "type": "WN",
+    "nps": "4\"",
+    "class": "150#",
+    "face": "RF",
+    "schedule": "XS",
+    "material": "A105",
+    "dim_std": "ANSI B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "2",
+   "uom": "pza",
+   "attributes": {
+    "type": "90° radio largo",
+    "nps": "2 1/2\"",
+    "schedule": "STD",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

@@ -1,0 +1,6 @@
+customer_id,name,tax_id,is_synthetic
+1,Minera Cerro Ficticio,RUC-DEMO-0001,1
+2,Pesquera Ejemplo del Norte,RUC-DEMO-0002,1
+3,Agroindustria Demostración,RUC-DEMO-0003,1
+4,Constructora Muestra,RUC-DEMO-0004,1
+5,Energía Imaginaria,RUC-DEMO-0005,1

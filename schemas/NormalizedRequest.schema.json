@@ -1,0 +1,459 @@
+{
+  "$defs": {
+    "AttributeCode": {
+      "description": "Atributos técnicos reconocidos. El orden es el de presentación.",
+      "enum": [
+        "type",
+        "nps",
+        "nps_2",
+        "class",
+        "schedule",
+        "material",
+        "manufacture",
+        "ends",
+        "face",
+        "trim",
+        "bore",
+        "operation",
+        "design_std",
+        "dim_std",
+        "certificate",
+        "brand"
+      ],
+      "title": "AttributeCode",
+      "type": "string"
+    },
+    "AttributeConflict": {
+      "additionalProperties": false,
+      "properties": {
+        "attribute_code": {
+          "$ref": "#/$defs/AttributeCode"
+        },
+        "line_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "values": {
+          "items": {
+            "$ref": "#/$defs/ConflictingValue"
+          },
+          "minItems": 2,
+          "title": "Values",
+          "type": "array"
+        }
+      },
+      "required": [
+        "line_id",
+        "attribute_code",
+        "values"
+      ],
+      "title": "AttributeConflict",
+      "type": "object"
+    },
+    "Category": {
+      "enum": [
+        "VALVE",
+        "PIPE",
+        "FLANGE",
+        "ELBOW",
+        "TEE",
+        "REDUCER"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "ConflictingValue": {
+      "additionalProperties": false,
+      "properties": {
+        "block_id": {
+          "$ref": "#/$defs/Text"
+        },
+        "norm_value": {
+          "$ref": "#/$defs/Text"
+        }
+      },
+      "required": [
+        "norm_value",
+        "block_id"
+      ],
+      "title": "ConflictingValue",
+      "type": "object"
+    },
+    "Criticality": {
+      "enum": [
+        "CRITICAL",
+        "CONTROLLED",
+        "INFORMATIVE"
+      ],
+      "title": "Criticality",
+      "type": "string"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "LineType": {
+      "enum": [
+        "PRODUCT",
+        "SERVICE"
+      ],
+      "title": "LineType",
+      "type": "string"
+    },
+    "MissingAttribute": {
+      "additionalProperties": false,
+      "properties": {
+        "attribute_code": {
+          "$ref": "#/$defs/AttributeCode"
+        },
+        "criticality": {
+          "$ref": "#/$defs/Criticality"
+        },
+        "line_id": {
+          "$ref": "#/$defs/Id"
+        }
+      },
+      "required": [
+        "line_id",
+        "attribute_code",
+        "criticality"
+      ],
+      "title": "MissingAttribute",
+      "type": "object"
+    },
+    "NormalizedAttribute": {
+      "additionalProperties": false,
+      "properties": {
+        "block_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "code": {
+          "$ref": "#/$defs/AttributeCode"
+        },
+        "norm_value": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quote": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "raw_value": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rule_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_type": {
+          "$ref": "#/$defs/SourceType"
+        },
+        "verification": {
+          "$ref": "#/$defs/Verification"
+        }
+      },
+      "required": [
+        "code",
+        "raw_value",
+        "norm_value",
+        "source_type",
+        "verification",
+        "rule_id",
+        "block_id",
+        "quote"
+      ],
+      "title": "NormalizedAttribute",
+      "type": "object"
+    },
+    "NormalizedLine": {
+      "additionalProperties": false,
+      "properties": {
+        "attributes": {
+          "items": {
+            "$ref": "#/$defs/NormalizedAttribute"
+          },
+          "title": "Attributes",
+          "type": "array"
+        },
+        "category_code": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Category"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "description_raw": {
+          "$ref": "#/$defs/Text"
+        },
+        "line_id": {
+          "$ref": "#/$defs/Id"
+        },
+        "line_type": {
+          "$ref": "#/$defs/LineType"
+        },
+        "quantity_e3": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/QuantityE3"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quantity_raw": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_ref": {
+          "$ref": "#/$defs/Text"
+        },
+        "uom": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Uom"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "uom_raw": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "line_id",
+        "source_ref",
+        "line_type",
+        "category_code",
+        "description_raw",
+        "quantity_raw",
+        "quantity_e3",
+        "uom_raw",
+        "uom",
+        "attributes"
+      ],
+      "title": "NormalizedLine",
+      "type": "object"
+    },
+    "NormalizedRequirement": {
+      "additionalProperties": false,
+      "description": "`attribute_code` nulo en una restricción significa que ningún atributo la representa.",
+      "properties": {
+        "attribute_code": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AttributeCode"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "block_id": {
+          "$ref": "#/$defs/Text"
+        },
+        "kind": {
+          "$ref": "#/$defs/RequirementKind"
+        },
+        "line_ids": {
+          "items": {
+            "$ref": "#/$defs/Id"
+          },
+          "title": "Line Ids",
+          "type": "array"
+        },
+        "nature": {
+          "$ref": "#/$defs/RequirementNature"
+        },
+        "requirement_ref": {
+          "$ref": "#/$defs/Text"
+        },
+        "value_raw": {
+          "$ref": "#/$defs/Text"
+        }
+      },
+      "required": [
+        "requirement_ref",
+        "nature",
+        "kind",
+        "value_raw",
+        "block_id",
+        "line_ids",
+        "attribute_code"
+      ],
+      "title": "NormalizedRequirement",
+      "type": "object"
+    },
+    "QuantityE3": {
+      "description": "Cantidad en milésimos",
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "RequirementKind": {
+      "enum": [
+        "CERTIFICATE",
+        "TEST",
+        "COATING",
+        "TRANSPORT",
+        "STANDARD",
+        "DELIVERY",
+        "DISCOUNT_REQUEST",
+        "OTHER"
+      ],
+      "title": "RequirementKind",
+      "type": "string"
+    },
+    "RequirementNature": {
+      "enum": [
+        "SERVICE",
+        "CONSTRAINT",
+        "COMMERCIAL"
+      ],
+      "title": "RequirementNature",
+      "type": "string"
+    },
+    "SourceType": {
+      "description": "Origen de un atributo de la solicitud. El del catálogo está en sus propias tablas.",
+      "enum": [
+        "CUSTOMER_DOC",
+        "RULE",
+        "USER"
+      ],
+      "title": "SourceType",
+      "type": "string"
+    },
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    },
+    "Uom": {
+      "enum": [
+        "EA",
+        "M",
+        "KG",
+        "M2",
+        "SERVICE"
+      ],
+      "title": "Uom",
+      "type": "string"
+    },
+    "Verification": {
+      "enum": [
+        "VERIFIED",
+        "INFERRED",
+        "PENDING"
+      ],
+      "title": "Verification",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "conflicts": {
+      "items": {
+        "$ref": "#/$defs/AttributeConflict"
+      },
+      "title": "Conflicts",
+      "type": "array"
+    },
+    "contract": {
+      "const": "NormalizedRequest",
+      "default": "NormalizedRequest",
+      "title": "Contract",
+      "type": "string"
+    },
+    "lines": {
+      "items": {
+        "$ref": "#/$defs/NormalizedLine"
+      },
+      "title": "Lines",
+      "type": "array"
+    },
+    "missing": {
+      "items": {
+        "$ref": "#/$defs/MissingAttribute"
+      },
+      "title": "Missing",
+      "type": "array"
+    },
+    "request_id": {
+      "$ref": "#/$defs/Id"
+    },
+    "requirements": {
+      "items": {
+        "$ref": "#/$defs/NormalizedRequirement"
+      },
+      "title": "Requirements",
+      "type": "array"
+    },
+    "ruleset_version": {
+      "$ref": "#/$defs/Text"
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "request_id",
+    "ruleset_version",
+    "lines",
+    "missing",
+    "conflicts",
+    "requirements"
+  ],
+  "title": "NormalizedRequest",
+  "type": "object"
+}

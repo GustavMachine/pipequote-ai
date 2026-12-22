@@ -1,0 +1,129 @@
+{
+ "group": "columnas",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Descripción | Diámetro | Material | Cantidad | Unidad"
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Descripción: Brida ciega 150# RF B16.5 | Diámetro: 8\" | Material: A182 F316L | Cantidad: 12 | Unidad: und"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Descripción: Codo 90° radio largo SCH 40 BW B16.9 | Diámetro: NPS 6 | Material: A403 WP316L | Cantidad: 6 | Unidad: pza"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Descripción: Te recta STD BW ASME B16.9 | Diámetro: 6\" | Material: WPB | Cantidad: 36 | Unidad: EA"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Descripción: Reducción concéntrica SCH 40 BW B16.9 | Diámetro: 6\" x 4\" | Material: A234 WPB | Cantidad: 50 | Unidad: und"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Descripción: Válvula check tipo columpio 150# flanged RF 316/PTFE B16.34 | Diámetro: 1 1/2\" | Material: A216 WCB | Cantidad: 6 | Unidad: und"
+  },
+  {
+   "id": "D2-S1-R07",
+   "text": "Descripción: Tubería XS SMLS BE ASME B36.10 | Diámetro: 3\" | Material: A53 Gr.B | Cantidad: 6 | Unidad: mts"
+  }
+ ],
+ "items": [
+  {
+   "category": "FLANGE",
+   "quantity": "12",
+   "uom": "und",
+   "attributes": {
+    "type": "ciega",
+    "nps": "8\"",
+    "class": "150#",
+    "face": "RF",
+    "material": "A182 F316L",
+    "dim_std": "B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "6",
+   "uom": "pza",
+   "attributes": {
+    "type": "90° radio largo",
+    "nps": "NPS 6",
+    "schedule": "SCH 40",
+    "material": "A403 WP316L",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "36",
+   "uom": "EA",
+   "attributes": {
+    "type": "recta",
+    "nps": "6\"",
+    "schedule": "STD",
+    "material": "WPB",
+    "ends": "BW",
+    "dim_std": "ASME B16.9"
+   }
+  },
+  {
+   "category": "REDUCER",
+   "quantity": "50",
+   "uom": "und",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "6\"",
+    "nps_2": "4\"",
+    "schedule": "SCH 40",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "6",
+   "uom": "und",
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "1 1/2\"",
+    "class": "150#",
+    "ends": "flanged",
+    "face": "RF",
+    "material": "A216 WCB",
+    "trim": "316/PTFE",
+    "design_std": "B16.34"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "6",
+   "uom": "mts",
+   "attributes": {
+    "nps": "3\"",
+    "schedule": "XS",
+    "material": "A53 Gr.B",
+    "manufacture": "SMLS",
+    "ends": "BE",
+    "dim_std": "ASME B36.10"
+   }
+  }
+ ],
+ "requirements": []
+}

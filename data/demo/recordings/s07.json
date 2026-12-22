@@ -1,0 +1,205 @@
+{
+  "model": "HANDWRITTEN",
+  "recorded_at": "2026-12-18T14:05:00+00:00",
+  "prompt_version": "v1",
+  "content_hash": "3a143ff3bb1680aff017b2a5212bf16d3482383c4066fc4fa1174664ab864c1e",
+  "output": {
+    "items": [
+      {
+        "item_ref": "I1",
+        "category": "PIPE",
+        "description_raw": "Tubo 4\" SCH 80 A106 Gr.B sin costura B36.10M",
+        "quantity_raw": {
+          "value": "1.200",
+          "evidence": {
+            "block_id": "D2-S1-R02",
+            "quote": "Cant.: 1.200"
+          }
+        },
+        "uom_raw": {
+          "value": "m",
+          "evidence": {
+            "block_id": "D2-S1-R02",
+            "quote": "Und.: m"
+          }
+        },
+        "attributes": [
+          {
+            "code": "nps",
+            "value_raw": "4\"",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "4\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A106 Gr.B",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "A106 Gr.B"
+            }
+          },
+          {
+            "code": "manufacture",
+            "value_raw": "sin costura",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "sin costura"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B36.10M",
+            "evidence": {
+              "block_id": "D2-S1-R02",
+              "quote": "B36.10M"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I2",
+        "category": "FLANGE",
+        "description_raw": "Brida ciega 3\" CL150 RF A105 B16.5",
+        "quantity_raw": {
+          "value": "1,200",
+          "evidence": {
+            "block_id": "D2-S1-R03",
+            "quote": "Cant.: 1,200"
+          }
+        },
+        "uom_raw": {
+          "value": "und",
+          "evidence": {
+            "block_id": "D2-S1-R03",
+            "quote": "Und.: und"
+          }
+        },
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "ciega",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "ciega"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "class",
+            "value_raw": "CL150",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "CL150"
+            }
+          },
+          {
+            "code": "face",
+            "value_raw": "RF",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "RF"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A105",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "A105"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.5",
+            "evidence": {
+              "block_id": "D2-S1-R03",
+              "quote": "B16.5"
+            }
+          }
+        ]
+      },
+      {
+        "item_ref": "I3",
+        "category": "ELBOW",
+        "description_raw": "Codo 90 LR 3\" SCH 80 A234 WPB BW B16.9",
+        "quantity_raw": {
+          "value": "8",
+          "evidence": {
+            "block_id": "D2-S1-R04",
+            "quote": "Cant.: 8"
+          }
+        },
+        "uom_raw": null,
+        "attributes": [
+          {
+            "code": "type",
+            "value_raw": "90 LR",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "90 LR"
+            }
+          },
+          {
+            "code": "nps",
+            "value_raw": "3\"",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "3\""
+            }
+          },
+          {
+            "code": "schedule",
+            "value_raw": "SCH 80",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "SCH 80"
+            }
+          },
+          {
+            "code": "material",
+            "value_raw": "A234 WPB",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "A234 WPB"
+            }
+          },
+          {
+            "code": "ends",
+            "value_raw": "BW",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "BW"
+            }
+          },
+          {
+            "code": "dim_std",
+            "value_raw": "B16.9",
+            "evidence": {
+              "block_id": "D2-S1-R04",
+              "quote": "B16.9"
+            }
+          }
+        ]
+      }
+    ],
+    "requirements": [],
+    "unparsed_fragments": []
+  }
+}

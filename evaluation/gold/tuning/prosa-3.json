@@ -1,0 +1,67 @@
+{
+ "group": "prosa",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Hola, necesitamos para una parada de planta 1 de válvula bola 3\" 600 LB flanged RF A216 WCB 316/PTFE API 6D; también 6 de tubería NPS 6 STD A106 Gr.B SMLS biselado B36.10M, y por último 36 de brida WN 4 pulg 600 LB RTJ SCH 80 A105 ANSI B16.5. Entrega en 15 días."
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  }
+ ],
+ "items": [
+  {
+   "category": "VALVE",
+   "quantity": "1",
+   "uom": null,
+   "attributes": {
+    "type": "bola",
+    "nps": "3\"",
+    "class": "600 LB",
+    "ends": "flanged",
+    "face": "RF",
+    "material": "A216 WCB",
+    "trim": "316/PTFE",
+    "design_std": "API 6D"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "6",
+   "uom": null,
+   "attributes": {
+    "nps": "NPS 6",
+    "schedule": "STD",
+    "material": "A106 Gr.B",
+    "manufacture": "SMLS",
+    "ends": "biselado",
+    "dim_std": "B36.10M"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "36",
+   "uom": null,
+   "attributes": {
+    "type": "WN",
+    "nps": "4 pulg",
+    "class": "600 LB",
+    "face": "RTJ",
+    "schedule": "SCH 80",
+    "material": "A105",
+    "dim_std": "ANSI B16.5"
+   }
+  }
+ ],
+ "requirements": [
+  {
+   "kind": "DELIVERY",
+   "items": [
+    1,
+    2,
+    3
+   ]
+  }
+ ]
+}

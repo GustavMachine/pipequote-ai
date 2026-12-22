@@ -1,0 +1,347 @@
+attribute_code,alias,canonical_value
+type,compuerta,GATE
+type,gate,GATE
+type,gate valve,GATE
+type,globo,GLOBE
+type,globe,GLOBE
+type,globe valve,GLOBE
+type,bola,BALL
+type,esférica,BALL
+type,esferica,BALL
+type,ball,BALL
+type,ball valve,BALL
+type,retención tipo columpio,CHECK-SWING
+type,retencion tipo columpio,CHECK-SWING
+type,check tipo columpio,CHECK-SWING
+type,check swing,CHECK-SWING
+type,swing check,CHECK-SWING
+type,retención tipo clapeta,CHECK-SWING
+type,retencion tipo clapeta,CHECK-SWING
+type,wn,WN
+type,weld neck,WN
+type,welding neck,WN
+type,cuello soldable,WN
+type,con cuello,WN
+type,so,SO
+type,slip on,SO
+type,slip-on,SO
+type,deslizante,SO
+type,bl,BL
+type,blind,BL
+type,ciega,BL
+type,90 lr,90-LR
+type,90° lr,90-LR
+type,90° radio largo,90-LR
+type,90 radio largo,90-LR
+type,90 grados radio largo,90-LR
+type,90 long radius,90-LR
+type,90 sr,90-SR
+type,90° sr,90-SR
+type,90° radio corto,90-SR
+type,90 radio corto,90-SR
+type,90 grados radio corto,90-SR
+type,90 short radius,90-SR
+type,45 lr,45-LR
+type,45° lr,45-LR
+type,45° radio largo,45-LR
+type,45 radio largo,45-LR
+type,45 grados radio largo,45-LR
+type,recta,EQUAL
+type,igual,EQUAL
+type,equal,EQUAL
+type,straight,EQUAL
+type,reductora,REDUCING
+type,reducida,REDUCING
+type,reducing,REDUCING
+type,concéntrica,CONCENTRIC
+type,concentrica,CONCENTRIC
+type,concentric,CONCENTRIC
+type,conc,CONCENTRIC
+type,excéntrica,ECCENTRIC
+type,excentrica,ECCENTRIC
+type,eccentric,ECCENTRIC
+type,ecc,ECCENTRIC
+class,cl150,CLASS:150
+class,cl 150,CLASS:150
+class,cl.150,CLASS:150
+class,class 150,CLASS:150
+class,clase 150,CLASS:150
+class,150#,CLASS:150
+class,#150,CLASS:150
+class,150 lb,CLASS:150
+class,150lb,CLASS:150
+class,150 lbs,CLASS:150
+class,cl300,CLASS:300
+class,cl 300,CLASS:300
+class,cl.300,CLASS:300
+class,class 300,CLASS:300
+class,clase 300,CLASS:300
+class,300#,CLASS:300
+class,#300,CLASS:300
+class,300 lb,CLASS:300
+class,300lb,CLASS:300
+class,300 lbs,CLASS:300
+class,cl600,CLASS:600
+class,cl 600,CLASS:600
+class,cl.600,CLASS:600
+class,class 600,CLASS:600
+class,clase 600,CLASS:600
+class,600#,CLASS:600
+class,#600,CLASS:600
+class,600 lb,CLASS:600
+class,600lb,CLASS:600
+class,600 lbs,CLASS:600
+class,pn10,PN:10
+class,pn 10,PN:10
+class,pn16,PN:16
+class,pn 16,PN:16
+class,pn25,PN:25
+class,pn 25,PN:25
+class,pn40,PN:40
+class,pn 40,PN:40
+class,jis 10k,JIS:10K
+class,10k,JIS:10K
+class,jis 20k,JIS:20K
+class,20k,JIS:20K
+schedule,sch 10s,SCHS:10
+schedule,sch10s,SCHS:10
+schedule,sch. 10s,SCHS:10
+schedule,cédula 10s,SCHS:10
+schedule,cedula 10s,SCHS:10
+schedule,sch 40s,SCHS:40
+schedule,sch40s,SCHS:40
+schedule,sch. 40s,SCHS:40
+schedule,cédula 40s,SCHS:40
+schedule,cedula 40s,SCHS:40
+schedule,sch 40,SCH:40
+schedule,sch40,SCH:40
+schedule,sch. 40,SCH:40
+schedule,sch-40,SCH:40
+schedule,cédula 40,SCH:40
+schedule,cedula 40,SCH:40
+schedule,schedule 40,SCH:40
+schedule,sch 80,SCH:80
+schedule,sch80,SCH:80
+schedule,sch. 80,SCH:80
+schedule,sch-80,SCH:80
+schedule,cédula 80,SCH:80
+schedule,cedula 80,SCH:80
+schedule,schedule 80,SCH:80
+schedule,sch 160,SCH:160
+schedule,sch160,SCH:160
+schedule,sch. 160,SCH:160
+schedule,sch-160,SCH:160
+schedule,cédula 160,SCH:160
+schedule,cedula 160,SCH:160
+schedule,schedule 160,SCH:160
+schedule,std,WALL:STD
+schedule,std wt,WALL:STD
+schedule,standard weight,WALL:STD
+schedule,xs,WALL:XS
+schedule,extra strong,WALL:XS
+schedule,xxs,WALL:XXS
+schedule,double extra strong,WALL:XXS
+material,a106 gr.b,ASTM:A106-B
+material,a106 gr. b,ASTM:A106-B
+material,a106 gr b,ASTM:A106-B
+material,a106-b,ASTM:A106-B
+material,a106 b,ASTM:A106-B
+material,a106 grado b,ASTM:A106-B
+material,astm a106 gr.b,ASTM:A106-B
+material,astm a106 gr. b,ASTM:A106-B
+material,astm a106 gr b,ASTM:A106-B
+material,astm a106 grado b,ASTM:A106-B
+material,a53 gr.b,ASTM:A53-B
+material,a53 gr. b,ASTM:A53-B
+material,a53 gr b,ASTM:A53-B
+material,a53-b,ASTM:A53-B
+material,a53 b,ASTM:A53-B
+material,a53 grado b,ASTM:A53-B
+material,astm a53 gr.b,ASTM:A53-B
+material,astm a53 gr. b,ASTM:A53-B
+material,astm a53 gr b,ASTM:A53-B
+material,astm a53 grado b,ASTM:A53-B
+material,a105,ASTM:A105
+material,a-105,ASTM:A105
+material,astm a105,ASTM:A105
+material,astm a-105,ASTM:A105
+material,a234 wpb,ASTM:A234-WPB
+material,a234-wpb,ASTM:A234-WPB
+material,a234 gr.wpb,ASTM:A234-WPB
+material,a234 gr. wpb,ASTM:A234-WPB
+material,astm a234 wpb,ASTM:A234-WPB
+material,astm a234 gr. wpb,ASTM:A234-WPB
+material,wpb,ASTM:A234-WPB
+material,a216 wcb,ASTM:A216-WCB
+material,a216-wcb,ASTM:A216-WCB
+material,a216 gr.wcb,ASTM:A216-WCB
+material,a216 gr. wcb,ASTM:A216-WCB
+material,astm a216 wcb,ASTM:A216-WCB
+material,astm a216 gr. wcb,ASTM:A216-WCB
+material,wcb,ASTM:A216-WCB
+material,a312 tp304l,ASTM:A312-TP304L
+material,a312-tp304l,ASTM:A312-TP304L
+material,a312 gr. tp304l,ASTM:A312-TP304L
+material,astm a312 tp304l,ASTM:A312-TP304L
+material,tp304l,ASTM:A312-TP304L
+material,a312 tp316l,ASTM:A312-TP316L
+material,a312-tp316l,ASTM:A312-TP316L
+material,a312 gr. tp316l,ASTM:A312-TP316L
+material,astm a312 tp316l,ASTM:A312-TP316L
+material,tp316l,ASTM:A312-TP316L
+material,a182 f304l,ASTM:A182-F304L
+material,a182-f304l,ASTM:A182-F304L
+material,a182 gr. f304l,ASTM:A182-F304L
+material,astm a182 f304l,ASTM:A182-F304L
+material,f304l,ASTM:A182-F304L
+material,a182 f316l,ASTM:A182-F316L
+material,a182-f316l,ASTM:A182-F316L
+material,a182 gr. f316l,ASTM:A182-F316L
+material,astm a182 f316l,ASTM:A182-F316L
+material,f316l,ASTM:A182-F316L
+material,a403 wp304l,ASTM:A403-WP304L
+material,a403-wp304l,ASTM:A403-WP304L
+material,a403 gr. wp304l,ASTM:A403-WP304L
+material,astm a403 wp304l,ASTM:A403-WP304L
+material,wp304l,ASTM:A403-WP304L
+material,a403 wp316l,ASTM:A403-WP316L
+material,a403-wp316l,ASTM:A403-WP316L
+material,a403 gr. wp316l,ASTM:A403-WP316L
+material,astm a403 wp316l,ASTM:A403-WP316L
+material,wp316l,ASTM:A403-WP316L
+material,a351 cf3m,ASTM:A351-CF3M
+material,a351-cf3m,ASTM:A351-CF3M
+material,a351 gr. cf3m,ASTM:A351-CF3M
+material,astm a351 cf3m,ASTM:A351-CF3M
+material,cf3m,ASTM:A351-CF3M
+material,a351 cf8m,ASTM:A351-CF8M
+material,a351-cf8m,ASTM:A351-CF8M
+material,a351 gr. cf8m,ASTM:A351-CF8M
+material,astm a351 cf8m,ASTM:A351-CF8M
+material,cf8m,ASTM:A351-CF8M
+manufacture,sin costura,SEAMLESS
+manufacture,s/c,SEAMLESS
+manufacture,smls,SEAMLESS
+manufacture,seamless,SEAMLESS
+manufacture,con costura,WELDED
+manufacture,c/c,WELDED
+manufacture,welded,WELDED
+manufacture,erw,WELDED
+ends,bridada,FLG
+ends,bridado,FLG
+ends,bridados,FLG
+ends,extremos bridados,FLG
+ends,flanged,FLG
+ends,flgd,FLG
+ends,flg,FLG
+ends,bw,BW
+ends,butt weld,BW
+ends,a tope,BW
+ends,soldable a tope,BW
+ends,be,BE
+ends,biselado,BE
+ends,biselados,BE
+ends,extremos biselados,BE
+ends,bevelled ends,BE
+ends,beveled ends,BE
+ends,pe,PE
+ends,plano,PE
+ends,planos,PE
+ends,extremos planos,PE
+ends,plain ends,PE
+face,rf,RF
+face,raised face,RF
+face,cara resaltada,RF
+face,cara con resalte,RF
+face,ff,FF
+face,flat face,FF
+face,cara plana,FF
+face,rtj,RTJ
+face,ring type joint,RTJ
+face,junta anular,RTJ
+trim,trim 8,API-TRIM:8
+trim,trim #8,API-TRIM:8
+trim,trim no. 8,API-TRIM:8
+trim,api trim 8,API-TRIM:8
+trim,trim 10,API-TRIM:10
+trim,trim #10,API-TRIM:10
+trim,trim no. 10,API-TRIM:10
+trim,api trim 10,API-TRIM:10
+trim,trim 12,API-TRIM:12
+trim,trim #12,API-TRIM:12
+trim,trim no. 12,API-TRIM:12
+trim,api trim 12,API-TRIM:12
+trim,316/ptfe,TRIM-MAT:316/PTFE
+trim,bola 316 asiento ptfe,TRIM-MAT:316/PTFE
+trim,ss316/ptfe,TRIM-MAT:316/PTFE
+bore,paso total,FULL
+bore,paso completo,FULL
+bore,full bore,FULL
+bore,full port,FULL
+bore,fb,FULL
+bore,paso reducido,REDUCED
+bore,reduced bore,REDUCED
+bore,reduced port,REDUCED
+bore,rb,REDUCED
+operation,volante,HANDWHEEL
+operation,handwheel,HANDWHEEL
+operation,palanca,LEVER
+operation,lever,LEVER
+operation,caja reductora,GEAR
+operation,engranaje,GEAR
+operation,gear,GEAR
+operation,gear operated,GEAR
+design_std,api 600,API:600
+design_std,api-600,API:600
+design_std,api600,API:600
+design_std,api 603,API:603
+design_std,api-603,API:603
+design_std,api603,API:603
+design_std,api 6d,API:6D
+design_std,api-6d,API:6D
+design_std,api6d,API:6D
+design_std,api 594,API:594
+design_std,api-594,API:594
+design_std,api594,API:594
+design_std,api 608,API:608
+design_std,api-608,API:608
+design_std,api608,API:608
+design_std,b16.34,ASME:B16.34
+design_std,asme b16.34,ASME:B16.34
+design_std,ansi b16.34,ASME:B16.34
+dim_std,b16.5,ASME:B16.5
+dim_std,asme b16.5,ASME:B16.5
+dim_std,ansi b16.5,ASME:B16.5
+dim_std,asme/ansi b16.5,ASME:B16.5
+dim_std,b16.9,ASME:B16.9
+dim_std,asme b16.9,ASME:B16.9
+dim_std,ansi b16.9,ASME:B16.9
+dim_std,asme/ansi b16.9,ASME:B16.9
+dim_std,b16.10,ASME:B16.10
+dim_std,asme b16.10,ASME:B16.10
+dim_std,ansi b16.10,ASME:B16.10
+dim_std,b36.10m,ASME:B36.10M
+dim_std,b36.10,ASME:B36.10M
+dim_std,asme b36.10m,ASME:B36.10M
+dim_std,asme b36.10,ASME:B36.10M
+dim_std,ansi b36.10,ASME:B36.10M
+dim_std,b36.19m,ASME:B36.19M
+dim_std,b36.19,ASME:B36.19M
+dim_std,asme b36.19m,ASME:B36.19M
+dim_std,asme b36.19,ASME:B36.19M
+dim_std,ansi b36.19,ASME:B36.19M
+dim_std,en 1092-1,EN:1092-1
+dim_std,en1092-1,EN:1092-1
+dim_std,din en 1092-1,EN:1092-1
+dim_std,jis b2220,JIS:B2220
+dim_std,jis b 2220,JIS:B2220
+certificate,en 10204 3.1,EN10204:3.1
+certificate,en10204 3.1,EN10204:3.1
+certificate,en 10204-3.1,EN10204:3.1
+certificate,certificado 3.1,EN10204:3.1
+certificate,3.1,EN10204:3.1
+certificate,en 10204 3.2,EN10204:3.2
+certificate,en10204 3.2,EN10204:3.2
+certificate,en 10204-3.2,EN10204:3.2
+certificate,certificado 3.2,EN10204:3.2
+certificate,3.2,EN10204:3.2

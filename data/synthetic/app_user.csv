@@ -1,0 +1,4 @@
+user_id,display_name,role,is_simulated
+1,Demo Comercial,SALES,1
+2,Demo Técnico,TECHNICAL,1
+3,Demo Aprobador,APPROVER,1

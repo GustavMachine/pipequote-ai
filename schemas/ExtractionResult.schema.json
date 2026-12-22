@@ -1,0 +1,302 @@
+{
+  "$defs": {
+    "AttributeCode": {
+      "description": "Atributos técnicos reconocidos. El orden es el de presentación.",
+      "enum": [
+        "type",
+        "nps",
+        "nps_2",
+        "class",
+        "schedule",
+        "material",
+        "manufacture",
+        "ends",
+        "face",
+        "trim",
+        "bore",
+        "operation",
+        "design_std",
+        "dim_std",
+        "certificate",
+        "brand"
+      ],
+      "title": "AttributeCode",
+      "type": "string"
+    },
+    "Category": {
+      "enum": [
+        "VALVE",
+        "PIPE",
+        "FLANGE",
+        "ELBOW",
+        "TEE",
+        "REDUCER"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "CitedValue": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "value": {
+          "$ref": "#/$defs/Text"
+        }
+      },
+      "required": [
+        "value",
+        "evidence"
+      ],
+      "title": "CitedValue",
+      "type": "object"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "block_id": {
+          "$ref": "#/$defs/Text"
+        },
+        "quote": {
+          "$ref": "#/$defs/Text"
+        }
+      },
+      "required": [
+        "block_id",
+        "quote"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "ExtractedAttribute": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/AttributeCode"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "value_raw": {
+          "$ref": "#/$defs/Text"
+        }
+      },
+      "required": [
+        "code",
+        "value_raw",
+        "evidence"
+      ],
+      "title": "ExtractedAttribute",
+      "type": "object"
+    },
+    "ExtractedItem": {
+      "additionalProperties": false,
+      "properties": {
+        "attributes": {
+          "items": {
+            "$ref": "#/$defs/ExtractedAttribute"
+          },
+          "title": "Attributes",
+          "type": "array"
+        },
+        "category": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Category"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "description_raw": {
+          "$ref": "#/$defs/Text"
+        },
+        "item_ref": {
+          "$ref": "#/$defs/Text"
+        },
+        "quantity_raw": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CitedValue"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "uom_raw": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CitedValue"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "item_ref",
+        "category",
+        "description_raw",
+        "quantity_raw",
+        "uom_raw",
+        "attributes"
+      ],
+      "title": "ExtractedItem",
+      "type": "object"
+    },
+    "ExtractedRequirement": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "kind": {
+          "$ref": "#/$defs/RequirementKind"
+        },
+        "nature": {
+          "$ref": "#/$defs/RequirementNature"
+        },
+        "requirement_ref": {
+          "$ref": "#/$defs/Text"
+        },
+        "scope": {
+          "$ref": "#/$defs/RequirementScope"
+        },
+        "value_raw": {
+          "$ref": "#/$defs/Text"
+        }
+      },
+      "required": [
+        "requirement_ref",
+        "nature",
+        "kind",
+        "value_raw",
+        "scope",
+        "evidence"
+      ],
+      "title": "ExtractedRequirement",
+      "type": "object"
+    },
+    "Id": {
+      "exclusiveMinimum": 0,
+      "type": "integer"
+    },
+    "RequirementKind": {
+      "enum": [
+        "CERTIFICATE",
+        "TEST",
+        "COATING",
+        "TRANSPORT",
+        "STANDARD",
+        "DELIVERY",
+        "DISCOUNT_REQUEST",
+        "OTHER"
+      ],
+      "title": "RequirementKind",
+      "type": "string"
+    },
+    "RequirementNature": {
+      "enum": [
+        "SERVICE",
+        "CONSTRAINT",
+        "COMMERCIAL"
+      ],
+      "title": "RequirementNature",
+      "type": "string"
+    },
+    "RequirementScope": {
+      "additionalProperties": false,
+      "properties": {
+        "categories": {
+          "items": {
+            "$ref": "#/$defs/Category"
+          },
+          "title": "Categories",
+          "type": "array"
+        },
+        "item_refs": {
+          "items": {
+            "$ref": "#/$defs/Text"
+          },
+          "title": "Item Refs",
+          "type": "array"
+        },
+        "type": {
+          "$ref": "#/$defs/ScopeType"
+        }
+      },
+      "required": [
+        "type",
+        "categories",
+        "item_refs"
+      ],
+      "title": "RequirementScope",
+      "type": "object"
+    },
+    "ScopeType": {
+      "enum": [
+        "ALL",
+        "CATEGORY",
+        "ITEMS"
+      ],
+      "title": "ScopeType",
+      "type": "string"
+    },
+    "Text": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "contract": {
+      "const": "ExtractionResult",
+      "default": "ExtractionResult",
+      "title": "Contract",
+      "type": "string"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/ExtractedItem"
+      },
+      "title": "Items",
+      "type": "array"
+    },
+    "request_id": {
+      "$ref": "#/$defs/Id"
+    },
+    "requirements": {
+      "items": {
+        "$ref": "#/$defs/ExtractedRequirement"
+      },
+      "title": "Requirements",
+      "type": "array"
+    },
+    "unparsed_fragments": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "title": "Unparsed Fragments",
+      "type": "array"
+    },
+    "version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "items",
+    "requirements",
+    "unparsed_fragments",
+    "request_id"
+  ],
+  "title": "ExtractionResult",
+  "type": "object"
+}

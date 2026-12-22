@@ -1,0 +1,4 @@
+role,max_line_bp,max_global_bp
+SALES,500,300
+TECHNICAL,0,0
+APPROVER,1500,1000

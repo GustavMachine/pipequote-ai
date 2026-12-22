@@ -1,0 +1,129 @@
+{
+ "group": "columnas",
+ "blocks": [
+  {
+   "id": "D1-P1-B01",
+   "text": "Estimados:"
+  },
+  {
+   "id": "D1-P1-B02",
+   "text": "Favor cotizar lo siguiente."
+  },
+  {
+   "id": "D1-P1-B03",
+   "text": "Saludos cordiales,\nLogística\nCliente Ficticio S.A.\nTelf: 01 555 0100"
+  },
+  {
+   "id": "D2-S1-R01",
+   "text": "Descripción | Diámetro | Material | Cantidad | Unidad"
+  },
+  {
+   "id": "D2-S1-R02",
+   "text": "Descripción: Reducción concéntrica STD BW B16.9 | Diámetro: 4\" x 2\" | Material: A234 Gr. WPB | Cantidad: 12 | Unidad: und"
+  },
+  {
+   "id": "D2-S1-R03",
+   "text": "Descripción: Válvula check tipo columpio CL150 flanged RTJ trim #8 B16.34 | Diámetro: 6\" | Material: ASTM A216 WCB | Cantidad: 1 | Unidad: pza"
+  },
+  {
+   "id": "D2-S1-R04",
+   "text": "Descripción: Tubo XS SMLS biselado B36.10M | Diámetro: 4\" | Material: ASTM A106 Gr. B | Cantidad: 4 | Unidad: mts"
+  },
+  {
+   "id": "D2-S1-R05",
+   "text": "Descripción: Brida ciega 600 LB FF ANSI B16.5 | Diámetro: 4\" | Material: A182 F316L | Cantidad: 50 | Unidad: pza"
+  },
+  {
+   "id": "D2-S1-R06",
+   "text": "Descripción: Codo 90 LR SCH 40 BW B16.9 | Diámetro: NPS 6 | Material: ASTM A234 WPB | Cantidad: 50 | Unidad: und"
+  },
+  {
+   "id": "D2-S1-R07",
+   "text": "Descripción: Tee recta STD BW ASME B16.9 | Diámetro: 2\" | Material: A234 WPB | Cantidad: 6 | Unidad: pza"
+  }
+ ],
+ "items": [
+  {
+   "category": "REDUCER",
+   "quantity": "12",
+   "uom": "und",
+   "attributes": {
+    "type": "concéntrica",
+    "nps": "4\"",
+    "nps_2": "2\"",
+    "schedule": "STD",
+    "material": "A234 Gr. WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "VALVE",
+   "quantity": "1",
+   "uom": "pza",
+   "attributes": {
+    "type": "check tipo columpio",
+    "nps": "6\"",
+    "class": "CL150",
+    "ends": "flanged",
+    "face": "RTJ",
+    "material": "ASTM A216 WCB",
+    "trim": "trim #8",
+    "design_std": "B16.34"
+   }
+  },
+  {
+   "category": "PIPE",
+   "quantity": "4",
+   "uom": "mts",
+   "attributes": {
+    "nps": "4\"",
+    "schedule": "XS",
+    "material": "ASTM A106 Gr. B",
+    "manufacture": "SMLS",
+    "ends": "biselado",
+    "dim_std": "B36.10M"
+   }
+  },
+  {
+   "category": "FLANGE",
+   "quantity": "50",
+   "uom": "pza",
+   "attributes": {
+    "type": "ciega",
+    "nps": "4\"",
+    "class": "600 LB",
+    "face": "FF",
+    "material": "A182 F316L",
+    "dim_std": "ANSI B16.5"
+   }
+  },
+  {
+   "category": "ELBOW",
+   "quantity": "50",
+   "uom": "und",
+   "attributes": {
+    "type": "90 LR",
+    "nps": "NPS 6",
+    "schedule": "SCH 40",
+    "material": "ASTM A234 WPB",
+    "ends": "BW",
+    "dim_std": "B16.9"
+   }
+  },
+  {
+   "category": "TEE",
+   "quantity": "6",
+   "uom": "pza",
+   "attributes": {
+    "type": "recta",
+    "nps": "2\"",
+    "schedule": "STD",
+    "material": "A234 WPB",
+    "ends": "BW",
+    "dim_std": "ASME B16.9"
+   }
+  }
+ ],
+ "requirements": []
+}

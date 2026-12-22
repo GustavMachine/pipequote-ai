@@ -1,0 +1,25 @@
+/// Clientes.
+table Cliente
+
+	column IdCliente
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column Cliente
+		dataType: string
+		summarizeBy: none
+		sourceColumn: name
+
+	partition Cliente = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "dim_customer.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"customer_id", Int64.Type}, {"name", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table

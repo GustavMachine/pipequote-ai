@@ -1,0 +1,17 @@
+attribute_code,name_es,data_type,description
+type,Tipo,ENUM,"Variante dentro de la familia: GATE, WN, 90-LR, EQUAL…"
+nps,Diámetro nominal,ENUM,"NPS:<pulgadas>, por ejemplo NPS:1-1/2. En sistemas métricos, DN:<número>"
+nps_2,Diámetro menor o derivación,ENUM,Igual formato que nps
+class,Clase de presión,ENUM,"CLASS:<número>, PN:<número> o JIS:<número>K. Nunca un número suelto"
+schedule,Schedule o espesor,ENUM,"SCH:<número>, SCHS:<número> (serie S, inoxidable) o WALL:<STD, XS, XXS>"
+material,Material,ENUM,Especificación y grado con su organismo: ASTM:A106-B
+manufacture,Fabricación,ENUM,SEAMLESS o WELDED
+ends,Extremos,ENUM,"FLG bridado, BW a tope, BE biselado, PE plano"
+face,Cara de brida,ENUM,"RF, FF o RTJ"
+trim,Trim,ENUM,API-TRIM:<número> o TRIM-MAT:<cierre/asiento>
+bore,Paso,ENUM,FULL o REDUCED
+operation,Accionamiento,ENUM,"HANDWHEEL, LEVER o GEAR"
+design_std,Norma de diseño,ENUM,Organismo y número: API:600
+dim_std,Norma dimensional,ENUM,Organismo y número: ASME:B16.5
+certificate,Certificado de material,ENUM,EN10204:3.1 o EN10204:3.2
+brand,Marca,TEXT,Marca del fabricante

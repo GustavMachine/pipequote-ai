@@ -1,0 +1,25 @@
+/// Familias de producto, más servicios y lo que no tiene familia.
+table Familia
+
+	column IdFamilia
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: category_code
+
+	column Familia
+		dataType: string
+		summarizeBy: none
+		sourceColumn: name
+
+	partition Familia = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(Carpeta & "dim_category.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"category_code", type text}, {"name", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
